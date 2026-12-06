@@ -1,0 +1,3474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Musa Khan — Design Portfolio</title>
+<meta name="description" content="Portfolio of Musa Khan — graphic designer, developer and student based in Delhi, India. Selected poster work, interactive web experiments and engineering projects." />
+<meta name="theme-color" content="#000000" />
+<meta name="color-scheme" content="dark light" />
+<meta name="author" content="Musa Khan" />
+<meta name="build" content="v9-native-crt" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Musa Khan" />
+<meta property="og:title" content="Musa Khan — Graphic Designer &amp; Developer" />
+<meta property="og:description" content="Selected poster work, interactive web experiments and engineering projects by Musa Khan, a graphic designer and developer in Delhi, India." />
+<meta property="og:image" content="assets/posters/01.jpg" />
+<meta property="og:image:alt" content="A poster from Musa Khan's design portfolio." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Musa Khan — Graphic Designer &amp; Developer" />
+<meta name="twitter:description" content="Selected poster work, interactive web experiments and engineering projects by Musa Khan, a graphic designer and developer in Delhi, India." />
+<meta name="twitter:image" content="assets/posters/01.jpg" />
+<link rel="preload" href="assets/fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/VCR.woff" as="font" type="font/woff" crossorigin />
+<link rel="preload" href="assets/posters/01.jpg" as="image" fetchpriority="high" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='24' font-family='Helvetica,Arial' font-size='24' font-style='italic' text-anchor='middle' fill='%23fff'%3Em%3C/text%3E%3C/svg%3E" />
+<style>
+/* ============================================================
+   musa khan. — black & white, gritty, minimal
+   One page, four sections: front, work, about, contact.
+   ============================================================ */
+
+@font-face{font-family:'Helv';src:url('assets/fonts/Helvetica.woff') format('woff'),url('assets/fonts/Helvetica.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Helv';src:url('assets/fonts/Helvetica.woff') format('woff'),url('assets/fonts/Helvetica.ttf') format('truetype');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Space Grotesk';src:url('assets/fonts/SpaceGrotesk.woff2') format('woff2');font-weight:300 700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Space Grotesk';src:url('assets/fonts/SpaceGrotesk-ext.woff2') format('woff2');font-weight:300 700;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Space Grotesk';src:url('assets/fonts/SpaceGrotesk.woff2') format('woff2');font-weight:300 700;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Space Grotesk';src:url('assets/fonts/SpaceGrotesk-ext.woff2') format('woff2');font-weight:300 700;font-style:italic;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'VCR';src:url('assets/fonts/VCR.woff') format('woff'),url('assets/fonts/VCR.ttf') format('truetype');font-weight:400;font-display:swap}
+
+:root{
+  --light:#ffffff;
+  --dark:#000000;
+  --on-light:#000000;
+  --on-dark:#ffffff;
+
+  --paper:var(--dark);
+  --el-inv:1;
+  --el-blend:screen;
+
+  --f:'Space Grotesk','Helv','Helvetica Neue',Helvetica,Arial,sans-serif;
+  --f-vcr:'VCR','Helv',monospace;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --gutter:clamp(1rem,3.5vw,3rem);
+  --fade-t:7svh;
+  --fade-b:7svh;
+  --trk:rgba(146,146,146,.42);
+  --trk-hi:rgba(190,190,190,.52);
+}
+
+@property --spin{syntax:'<angle>';inherits:false;initial-value:0deg}
+
+body.is-invert{
+  --light:#000000;
+  --dark:#ffffff;
+  --on-light:#ffffff;
+  --on-dark:#000000;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--dark);color:var(--on-dark);
+  font-family:var(--f);line-height:1.5;font-size:1rem;
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+body.is-booting{overflow:hidden}
+body.is-booting .stage{opacity:0}
+
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+::selection{background:currentColor;color:var(--light)}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+
+/* track overlay for the hero type */
+.typetrack{
+  position:absolute;inset:0;width:100%;height:100%;z-index:4;
+  pointer-events:none;mix-blend-mode:difference;opacity:0;
+  transition:opacity 1.2s var(--ease) .2s;
+}
+.typetrack.is-on{opacity:1}
+.nojs{
+  position:fixed;left:0;right:0;top:0;z-index:250;margin:0;
+  padding:.9rem var(--gutter);background:var(--light);color:var(--on-light);
+  font-size:14px;text-align:center;
+}
+
+.backdrop{position:fixed;inset:0;z-index:-1;background:var(--dark)}
+.sec{position:relative;overflow:hidden}
+
+.sec--dark{--paper:var(--dark);color:var(--on-dark);--el-blend:screen;--el-inv:1}
+body.is-invert .sec--dark{--el-blend:multiply;--el-inv:0}
+
+/* cut-outs: dark artwork on white paper, screened onto the black page */
+.el,.boot__img,.lay--icons img{filter:invert(var(--el-inv));user-select:none;-webkit-user-drag:none}
+.el{position:absolute;pointer-events:none;z-index:1;mix-blend-mode:var(--el-blend);transform:translateY(var(--ty,0))}
+
+/* ============ LOADER ============ */
+.boot{
+  position:fixed;inset:0;z-index:200;background:var(--light);color:var(--on-light);
+  --el-inv:0;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6rem;
+  transition:opacity .5s var(--ease),visibility .5s;
+}
+body.is-invert .boot{--el-inv:1}
+.boot.is-done{opacity:0;visibility:hidden}
+.boot__word{
+  font-family:var(--f-vcr);font-size:clamp(3.4rem,10vw,7.4rem);
+  letter-spacing:.05em;line-height:1;color:var(--on-light);
+  -webkit-font-smoothing:none;
+}
+.boot__bar{width:min(230px,44vw);height:2px;background:currentColor;opacity:.18;position:relative;overflow:hidden}
+.boot__bar span{position:absolute;inset:0 100% 0 0;background:var(--on-light);transition:right .16s linear}
+.boot__pct{font-family:var(--f-vcr);font-size:.95rem;letter-spacing:.14em;color:var(--on-light);opacity:.55}
+
+/* ============ FIXED CONTROLS ============ */
+.ctl{
+  position:fixed;right:var(--gutter);bottom:calc(var(--gutter) - .3rem);z-index:95;
+  display:flex;flex-direction:column;align-items:flex-end;gap:.18rem;
+  mix-blend-mode:difference;
+  opacity:0;transition:opacity .8s var(--ease) .2s;
+}
+.is-lit .ctl{opacity:1}
+.ctl__acts{display:contents}
+.ctl__brand,.ctl__nav,.mnav{display:none}
+.ctl__txt,.ctl__sub{display:none}
+.ctl__b{
+  background:none;border:0;border-radius:0;padding:2.88px 0;cursor:pointer;
+  font-family:var(--f);font-size:13.76px;font-weight:400;color:#fff;
+  line-height:1.35;position:relative;display:block;text-align:right;
+}
+.ctl__b .ico-note{width:26px;height:26px;display:block;margin-left:auto}
+.ctl__tip{
+  position:absolute;right:100%;top:50%;transform:translateY(-50%);
+  margin-right:.7rem;white-space:nowrap;
+  font-family:var(--f-vcr);font-size:12px;letter-spacing:.06em;
+  color:var(--on-dark);opacity:0;pointer-events:none;
+  transition:opacity .2s var(--ease);
+  text-shadow:0 1px 8px rgba(0,0,0,.85);
+}
+.ctl__b:hover .ctl__tip,.ctl__b:focus-visible .ctl__tip{opacity:.9}
+@media (pointer:coarse){.ctl__b{padding:6px 0}}
+.ctl__b::after{content:'';position:absolute;left:0;right:100%;bottom:.1rem;height:1px;background:currentColor;transition:right .35s var(--ease)}
+.ctl__b:hover::after,.ctl__b[aria-pressed="true"]::after{right:0}
+
+/* ============ MOBILE MENU ============ */
+/* The fixed control stack doubles as the menu panel on narrow screens; the
+   desktop layout is untouched because .ctl__acts is flattened above. */
+body.is-menu{overflow:hidden}
+.mnav__t{line-height:1}
+.mnav__i{display:grid;gap:5px;width:19px}
+.mnav__i i{display:block;height:1px;background:currentColor;transform-origin:center;transition:transform .35s var(--ease)}
+body.is-menu .mnav__i i:first-child{transform:translateY(3px) rotate(45deg)}
+body.is-menu .mnav__i i:last-child{transform:translateY(-3px) rotate(-45deg)}
+
+/* ============ STAGE ============ */
+.stage{
+  position:absolute;inset:0 auto;left:50%;margin:auto 0;translate:-50% 0;
+  width:max(100vw, calc(100svh * 16 / 9));
+  height:max(100svh, calc(100vw * 9 / 16));
+  container-type:size;
+  background:var(--paper);
+  --vtop:calc(50% - 50svh);
+  --vbot:calc(50% + 50svh);
+  -webkit-mask-image:linear-gradient(to bottom,
+      transparent var(--vtop),
+      #000 calc(var(--vtop) + var(--fade-t)),
+      #000 calc(var(--vbot) - var(--fade-b)),
+      transparent var(--vbot));
+          mask-image:linear-gradient(to bottom,
+      transparent var(--vtop),
+      #000 calc(var(--vtop) + var(--fade-t)),
+      #000 calc(var(--vbot) - var(--fade-b)),
+      transparent var(--vbot));
+}
+.hero .stage{--fade-t:0}
+.contact .stage{--fade-b:0}
+.lay{
+  position:absolute;margin:0;z-index:5;font-weight:400;letter-spacing:-.02em;line-height:1;transform:translateY(var(--ty,0))
+}
+
+/* tracking overlay */
+.trk{
+  position:absolute;inset:0;width:100%;height:100%;z-index:3;
+  pointer-events:none;mix-blend-mode:difference;
+  opacity:0;transition:opacity 1.6s var(--ease) .25s;
+}
+.trk.is-on{opacity:1}
+
+/* ---- 01 front ---- */
+.hero{height:100svh;display:grid;place-items:center}
+.el--star-a{left:68.30%;top:-14.41%;width:27.46%}
+.el--star-b{left:-12.78%;top:14.13%;width:52.78%}
+.el--star-a,.el--star-b{transform:translateY(var(--ty,0)) rotate(var(--spin))}
+.el--star-a{animation:spin-cw 128s linear infinite}
+.el--star-b{animation:spin-ccw 173s linear infinite}
+@keyframes spin-cw {to{--spin:360deg}}
+@keyframes spin-ccw{to{--spin:-360deg}}
+.el--vinyl{
+  left:39.20%;top:28.20%;width:18.30%;
+  --el-inv:0;
+  height: auto;
+  display: block;
+  transform:perspective(1200px) translateY(var(--ty,0)) rotate(-7deg) rotateY(22deg) rotateX(7deg) rotate(var(--spin));
+  animation:spin-cw 52s linear infinite;
+  /* hold position while the body boots, then commit so the spin animation
+     is never janky or visible-twitchy for one frame */
+  will-change:transform;
+}
+
+/* small background stickers */
+.el--spark-a{left:66%;top:77%;width:9%}
+.el--spark-b{left:84%;top:5%;width:6%}
+.el--spark-c{left:80%;top:9%;width:7%}
+.el--spark-d{left:4%;top:70%;width:7%}
+.lay--musa{left:28.33%;top:43.0%;font-size:4cqw;font-style:italic}
+.lay--khan{left:58.10%;top:43.0%;font-size:4cqw;font-style:italic}
+
+@keyframes sd{0%{transform:translateY(-100%)}60%,100%{transform:translateY(100%)}}
+
+/* ---- 02 work ---- */
+.machine{height:100svh;display:flex;flex-direction:column;position:relative}
+.machine .stage{z-index:1}
+/* a quiet fade under the controls so the dotted flower never eats them */
+.machine::after{
+  content:'';position:absolute;left:0;right:0;bottom:0;height:18svh;z-index:4;
+  pointer-events:none;background:linear-gradient(to top,var(--paper) 6%,transparent);
+}
+.el--flower{
+  height:104svh;width:auto;
+  left:calc(50cqw - 56.3svh);
+  top:calc(50cqh - 52svh);
+  transform:translateY(var(--ty,0)) rotate(var(--spin));
+  animation:spin-cw 214s linear infinite;
+}
+.machine__stage{position:relative;flex:1;min-height:0;z-index:5;isolation:isolate}
+.machine__stage::before{
+  content:'';position:absolute;z-index:0;left:50%;top:50%;width:min(78vw,980px);height:min(74vh,700px);
+  transform:translate(-50%,-43%);pointer-events:none;
+  background:radial-gradient(ellipse at 48% 54%,rgba(167,213,240,.045) 0,rgba(119,169,204,.018) 35%,transparent 72%);
+  filter:blur(24px);opacity:.75;
+}
+.machine__stage::after{
+  content:'';position:absolute;z-index:0;left:50%;bottom:9%;width:min(50vw,650px);height:8%;
+  transform:translateX(-50%);pointer-events:none;border-radius:50%;
+  background:radial-gradient(ellipse,rgba(0,0,0,.78),transparent 68%);filter:blur(10px);
+}
+#tvCanvas{position:absolute;z-index:1;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab;filter:drop-shadow(0 24px 48px rgba(0,0,0,.58))}
+#tvCanvas:focus-visible{outline-offset:-4px}
+/* shown only when WebGL cannot start, so the viewer still has a poster */
+.tvfallback{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:contain;padding:clamp(1.5rem,7vw,5rem);opacity:.92;
+  background:radial-gradient(ellipse at center,rgba(0,0,0,.85) 0%,transparent 70%);
+}
+.machine__loading{position:absolute;inset:auto 0 50% 0;text-align:center;z-index:3;transition:opacity .5s}
+.machine__loading.is-off{opacity:0;pointer-events:none}
+.spin{display:inline-block;width:11px;height:11px;border:1px solid currentColor;border-top-color:transparent;border-radius:50%;opacity:.5;animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* poster controls — separate from the model */
+.tvui{
+  position:absolute;left:50%;bottom:clamp(1.4rem,4.5vh,2.6rem);z-index:7;
+  transform:translateX(-50%);
+  display:flex;align-items:baseline;gap:1.2rem;white-space:nowrap;
+  padding:.35rem 1.1rem;
+  color:var(--on-dark);
+  background:radial-gradient(ellipse at center,rgba(0,0,0,.72) 0%,rgba(0,0,0,.4) 55%,transparent 100%);
+  text-shadow:0 1px 10px rgba(0,0,0,.85),0 0 3px rgba(0,0,0,.7);
+}
+.tvcount{font-family:var(--f-vcr);font-size:13.76px;letter-spacing:.08em;opacity:.62;font-variant-numeric:tabular-nums}
+.tvcount b{font-weight:400;opacity:1}
+.tvbtn{
+  background:none;border:0;border-radius:0;padding:2.88px 0;cursor:pointer;
+  font-family:var(--f);font-size:16px;font-weight:400;color:var(--on-dark);line-height:1.35;
+  position:relative;
+}
+.tvbtn::after{content:'';position:absolute;left:0;right:100%;bottom:0;height:1px;background:currentColor;transition:right .35s var(--ease)}
+.tvbtn:hover::after,.tvbtn:focus-visible::after{right:0}
+.tvcount.is-swap b{animation:flick .3s steps(2) both}
+
+.rail{
+  position:absolute;left:var(--gutter);bottom:clamp(1.6rem,5vh,3.2rem);z-index:6;
+  display:flex;align-items:baseline;gap:.45rem;font-family:var(--f-vcr);color:var(--on-dark);
+  text-shadow:0 1px 10px rgba(0,0,0,.85),0 0 3px rgba(0,0,0,.7);
+}
+.rail b{font-size:clamp(1.8rem,4vw,3rem);font-weight:400;line-height:1;font-variant-numeric:tabular-nums}
+.rail i{font-style:normal;font-size:.9rem;opacity:.45}
+.rail__open{
+  margin-left:.7rem;align-self:center;width:36px;height:36px;display:grid;place-items:center;
+  border:1px solid currentColor;font-size:1rem;line-height:1;
+  transition:background .25s,color .25s,transform .4s var(--ease);
+}
+.rail__open:hover{background:var(--on-dark);color:var(--dark);transform:translate(2px,-2px)}
+.rail.is-swap b{animation:flick .3s steps(2) both}
+@keyframes flick{0%{opacity:0}50%,100%{opacity:1}}
+
+/* ---- tech workstation ---- */
+.machine.is-tech{height:100svh}
+.machine.is-tech .stage{opacity:.12}
+.el--tech{right:-2%;top:12%;width:7vw;z-index:0;opacity:.5}
+.tech{position:relative;z-index:5;flex:1;min-height:0;width:100%;overflow:hidden;isolation:isolate}
+.tech::before{
+  content:'';position:absolute;z-index:0;left:50%;top:49%;width:min(88vw,1180px);height:min(82vh,760px);
+  transform:translate(-50%,-50%);pointer-events:none;
+  background:radial-gradient(ellipse at 50% 44%,rgba(170,217,245,.04),rgba(119,169,204,.014) 38%,transparent 72%);
+  filter:blur(28px);
+}
+.tech__scene{
+  position:absolute;z-index:1;inset:0;
+  transform-origin:50% 48%;
+  transform:none;
+}
+body.is-os-modal .tech__scene{transform:none!important}
+body.is-os-modal .tech__hint{visibility:hidden!important}
+#pcCanvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;cursor:grab;touch-action:pan-y;filter:drop-shadow(0 26px 54px rgba(0,0,0,.66));transition:opacity .9s var(--ease)}
+.tech.is-3d #pcCanvas{opacity:1}
+
+/* renderer unavailable / still loading: a CSS monitor keeps the screen grounded */
+.pc__fallback{
+  position:absolute;z-index:1;border:12px solid #101010;border-radius:9px;
+  background:#030303;box-sizing:border-box;
+  box-shadow:0 30px 90px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.09),inset 0 0 0 1px #000;
+  transition:opacity .6s var(--ease);
+}
+.pc__fallback::before{
+  content:'';position:absolute;left:50%;top:calc(100% + var(--bezel,12px));width:17%;height:15%;
+  transform:translateX(-50%);
+  background:linear-gradient(90deg,#070707,#1d1d1d 46%,#070707);
+  border-left:1px solid rgba(255,255,255,.06);border-right:1px solid rgba(255,255,255,.06);
+}
+.pc__fallback::after{
+  content:'';position:absolute;left:50%;top:calc(100% + var(--bezel,12px) + 15%);width:46%;height:2.2%;
+  transform:translateX(-50%);background:#141414;border-radius:50%;
+  box-shadow:0 12px 34px rgba(0,0,0,.75);
+}
+.tech.is-3d .pc__fallback{opacity:0;pointer-events:none}
+
+.pc__screen{
+  position:absolute;z-index:3;overflow:hidden;background:#050505;transform-origin:0 0;
+  will-change:transform;
+  opacity:0;transition:opacity .6s var(--ease);
+  box-shadow:inset 0 0 0 2px rgba(0,0,0,.98),inset 0 0 34px rgba(0,0,0,.72);
+}
+.tech.is-ready .pc__screen{opacity:1}
+.pc__screen::before{
+  content:'';position:absolute;inset:0;z-index:30;pointer-events:none;
+  background:radial-gradient(ellipse at center,transparent 58%,rgba(0,0,0,.46) 100%);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.035),inset 0 0 18px rgba(0,0,0,.55);
+}
+.pc__screen::after{
+  content:'';position:absolute;inset:0;z-index:31;pointer-events:none;opacity:.28;
+  background:repeating-linear-gradient(to bottom,rgba(0,0,0,.2) 0 1px,transparent 1px 3px);
+  mix-blend-mode:multiply;
+}
+
+.pc__loading{
+  position:absolute;z-index:4;left:50%;top:50%;transform:translate(-50%,-50%);
+  display:flex;align-items:center;gap:.65rem;pointer-events:none;
+  font-family:var(--f-vcr);font-size:10px;letter-spacing:.14em;text-transform:lowercase;
+  color:var(--on-dark);opacity:.62;transition:opacity .4s;
+}
+.pc__loading.is-off{opacity:0}
+.tech__hint{
+  position:absolute;left:50%;bottom:max(1.1rem,2.2vh);z-index:4;transform:translateX(-50%);
+  margin:0;pointer-events:none;white-space:nowrap;text-align:center;
+  font-family:var(--f-vcr);font-size:11px;letter-spacing:.09em;text-transform:lowercase;
+  color:var(--on-dark);opacity:.42;
+}
+.tech__hint span{opacity:.72}
+.tech__hint kbd{font:inherit;border:1px solid currentColor;padding:0 .3em;opacity:.8}
+.tech__hint-touch{display:none}
+@media (hover:none){
+  .tech__hint-esc{display:none}
+  .tech__hint-touch{display:inline}
+}
+
+/* ---- the screen: a tiny retro desktop ---- */
+.os{
+  position:absolute;inset:2px;display:flex;flex-direction:column;overflow:hidden;
+  container-type:size;
+  background:#050505;color:#f5f5f5;
+  --os-line:rgba(255,255,255,.17);
+  --os-dim:rgba(255,255,255,.55);
+  font-family:var(--f);
+}
+.os__top{
+  position:relative;z-index:5;flex:none;height:7.4%;min-height:16px;
+  display:flex;align-items:center;gap:2.2cqw;padding:0 1.7cqw;
+  border-bottom:1px solid var(--os-line);background:#0a0a0a;
+  font-family:var(--f-vcr);font-size:1.32cqw;letter-spacing:.08em;text-transform:lowercase;
+  color:rgba(255,255,255,.84);
+}
+.os__brand{white-space:nowrap}
+.os__brand b{font-weight:400;opacity:.42}
+.os__path{opacity:.55;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.os__clock{margin-left:auto;font-variant-numeric:tabular-nums;opacity:.82;white-space:nowrap}
+
+.os__wall{
+  position:absolute;left:0;right:0;top:7.4%;bottom:8.8%;z-index:0;overflow:hidden;
+  pointer-events:none;background:
+    radial-gradient(circle at 50% 42%,rgba(255,255,255,.055),transparent 56%),
+    linear-gradient(rgba(255,255,255,.032) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.032) 1px,transparent 1px);
+  background-size:auto,5.2cqw 5.2cqw,5.2cqw 5.2cqw;
+}
+.os__wall::before{
+  content:'';position:absolute;left:50%;top:50%;width:35cqw;height:35cqw;
+  transform:translate(-50%,-50%);border:1px solid rgba(255,255,255,.075);border-radius:50%;
+}
+.os__wall::after{
+  content:'✳';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  font-family:var(--f-vcr);font-size:19cqw;line-height:1;color:rgba(255,255,255,.032);
+  animation:os-spin 140s linear infinite;
+}
+@keyframes os-spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+
+.os__desk{
+  position:relative;z-index:2;flex:1;min-height:0;
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;
+  align-content:center;justify-items:center;align-items:center;
+  gap:1.1cqh 1.2cqw;padding:2.4cqh 4.5cqw 5.2cqh;
+}
+.osicon{
+  appearance:none;background:none;border:0;margin:0;padding:.7cqw;
+  width:100%;max-width:15.5cqw;display:flex;flex-direction:column;align-items:center;gap:.5cqh;
+  color:#fff;font-family:inherit;text-align:center;cursor:pointer;
+  touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+}
+.osicon__art{
+  width:6.3cqw;height:6.3cqw;min-width:30px;min-height:30px;display:grid;place-items:center;
+  border:1px solid rgba(255,255,255,.52);color:#fff;
+  background:linear-gradient(145deg,rgba(255,255,255,.1),rgba(255,255,255,.015));
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.6),0 4px 14px rgba(0,0,0,.35);
+  transition:background .2s,color .2s,transform .3s var(--ease),border-color .2s;
+}
+.osicon__art svg{width:56%;height:56%;display:block}
+.osicon__art--brand svg{width:58%;height:58%}
+.osicon__t{font-family:var(--f-vcr);font-size:1.3cqw;line-height:1.15;letter-spacing:.04em;text-transform:lowercase}
+.osicon__s{font-family:var(--f-vcr);font-size:.86cqw;line-height:1;letter-spacing:.1em;opacity:.38}
+.osicon:hover .osicon__art,.osicon:focus-visible .osicon__art{background:#fff;color:#000;border-color:#fff;transform:translateY(-2px)}
+.osicon:hover .osicon__t{opacity:.72}
+.osicon:active .osicon__art{transform:translateY(0) scale(.96)}
+.osicon--out .osicon__s::after{content:' ↗'}
+
+.os__task{
+  position:relative;z-index:5;flex:none;height:8.8%;min-height:18px;
+  display:flex;align-items:center;gap:2cqw;padding:0 1.7cqw;
+  border-top:1px solid var(--os-line);background:#0a0a0a;
+  font-family:var(--f-vcr);font-size:1.16cqw;letter-spacing:.08em;text-transform:lowercase;
+  color:rgba(255,255,255,.6);
+}
+.os__start{color:#fff;border:1px solid rgba(255,255,255,.32);padding:.16cqh .8cqw;white-space:nowrap}
+.os__taskmsg{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.6}
+.os__net{margin-left:auto;display:flex;align-items:center;gap:.55cqw;white-space:nowrap;opacity:.7}
+.os__net i{width:.5cqw;height:.5cqw;min-width:4px;min-height:4px;background:#fff;border-radius:50%;box-shadow:0 0 7px #fff;animation:os-pulse 2.4s ease-in-out infinite}
+@keyframes os-pulse{0%,100%{opacity:.45}50%{opacity:1}}
+
+.os__shade{
+  position:absolute;left:0;right:0;top:7.4%;bottom:8.8%;z-index:8;
+  background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.os.is-open .os__shade{opacity:1;pointer-events:auto}
+
+.oswin{
+  position:absolute;z-index:10;
+  left:4.4%;right:4.4%;top:calc(7.4% + 1.4cqh);bottom:calc(8.8% + 1.4cqh);
+  display:flex;flex-direction:column;min-height:0;
+  background:#070707;border:1px solid rgba(255,255,255,.5);
+  box-shadow:0 24px 60px rgba(0,0,0,.85),inset 0 0 0 1px rgba(0,0,0,.9);
+}
+.oswin__bar{
+  flex:none;display:flex;align-items:center;gap:1.2cqw;
+  min-height:4.8cqh;padding:.6cqh 1.3cqw;
+  border-bottom:1px solid rgba(255,255,255,.25);background:#101010;
+  font-family:var(--f-vcr);font-size:1.2cqw;letter-spacing:.07em;text-transform:lowercase;
+}
+.oswin__title{color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.oswin__meta{opacity:.4;font-size:.92cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.oswin__x,.oswin__back{
+  appearance:none;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;
+  font-family:var(--f-vcr);font-size:1.05cqw;line-height:1;padding:.45cqh .8cqw;
+  cursor:pointer;min-width:30px;min-height:30px;text-transform:lowercase;
+  transition:background .2s,color .2s;
+}
+.oswin__x{margin-left:auto;font-size:1.7cqw;padding:.1cqh .7cqw;min-width:30px;min-height:30px}
+.oswin__x:hover,.oswin__back:hover{background:#fff;color:#000}
+.oswin__body{
+  flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;
+  scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.28) transparent;
+}
+.oswin__body::-webkit-scrollbar{width:6px}
+.oswin__body::-webkit-scrollbar-thumb{background:rgba(255,255,255,.26)}
+.oswin__body::-webkit-scrollbar-track{background:transparent}
+
+/* project folder */
+.projlist{
+  list-style:none;margin:0;padding:1.25cqw;display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));gap:1.05cqw;
+}
+.prow{
+  position:relative;width:100%;min-width:0;display:flex;flex-direction:column;
+  align-items:stretch;gap:.58cqh;padding:.72cqw;
+  border:1px solid rgba(255,255,255,.16);
+  background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  color:#fff;text-align:left;cursor:pointer;font-family:inherit;
+  transition:background .18s,border-color .18s,transform .25s var(--ease);
+}
+.prow:hover,.prow:focus-visible{background:rgba(255,255,255,.075);border-color:rgba(255,255,255,.48);transform:translateY(-2px)}
+.prow__icon{position:relative;display:block;overflow:hidden;aspect-ratio:16/8.4;border:1px solid rgba(255,255,255,.18);background:#111}
+.prow__icon::after{content:'';position:absolute;inset:0;background:linear-gradient(145deg,transparent 55%,rgba(255,255,255,.09));pointer-events:none}
+.prow__icon img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08) brightness(.78);transition:filter .25s,transform .45s var(--ease)}
+.prow:hover .prow__icon img,.prow:focus-visible .prow__icon img{filter:grayscale(.15) contrast(1.04) brightness(.95);transform:scale(1.025)}
+.prow__idx{position:absolute;left:1.05cqw;top:1.02cqw;z-index:2;font-family:var(--f-vcr);font-size:.78cqw;opacity:.9;font-variant-numeric:tabular-nums;background:rgba(0,0,0,.7);border:1px solid rgba(255,255,255,.3);padding:.16cqh .38cqw}
+.prow__main{display:block;min-width:0}
+.prow__name{display:block;font-size:1.5cqw;line-height:1.08;letter-spacing:-.015em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.prow__sub{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:.28cqh;font-size:1.02cqw;line-height:1.35;opacity:.62}
+.prow__tags{font-family:var(--f-vcr);font-size:.72cqw;letter-spacing:.04em;opacity:.46;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prow__ar{position:absolute;right:1.02cqw;top:1cqw;z-index:2;font-size:1cqw;line-height:1;opacity:.8;background:rgba(0,0,0,.7);border:1px solid rgba(255,255,255,.3);padding:.17cqh .35cqw}
+
+/* built-in runner game */
+.oswin--game .oswin__body{overflow:hidden}
+.game{height:100%;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:1.1cqh;padding:1.4cqw;background:radial-gradient(circle at 50% 40%,rgba(255,255,255,.035),transparent 58%)}
+.game__screen{position:relative;width:100%;aspect-ratio:16/7;max-height:78%;align-self:center;border:1px solid rgba(255,255,255,.35);background:#020202;overflow:hidden}
+.game__screen canvas{display:block;width:100%;height:100%;cursor:pointer;touch-action:manipulation}
+.game__hud{position:absolute;left:1.1cqw;right:1.1cqw;top:.8cqh;z-index:2;display:flex;justify-content:space-between;gap:1cqw;pointer-events:none;font-family:var(--f-vcr);font-size:.85cqw;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.76);text-shadow:0 1px 4px #000}
+.game__bar{display:flex;align-items:center;justify-content:space-between;gap:1cqw;font-family:var(--f-vcr);font-size:.82cqw;letter-spacing:.06em;text-transform:lowercase;color:rgba(255,255,255,.55)}
+.game__bar button{appearance:none;border:1px solid rgba(255,255,255,.34);background:none;color:#fff;font:inherit;letter-spacing:inherit;padding:.5cqh .9cqw;min-height:30px;cursor:pointer}
+.game__bar button:hover,.game__bar button:focus-visible{background:#fff;color:#000}
+.game__keys{margin-left:auto;text-align:right}
+
+/* project detail */
+.pdet{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:2.2cqw;padding:2.2cqw}
+.pdet__content{min-width:0}
+.pdet__media{position:relative;align-self:start;overflow:hidden;border:1px solid rgba(255,255,255,.18);background:#111}
+.pdet__media img{display:block;width:100%;height:auto;aspect-ratio:16/7.6;object-fit:cover;filter:grayscale(1) contrast(1.08) brightness(.94);opacity:.92}
+.pdet__year{position:absolute;right:.8cqw;bottom:.8cqw;font-family:var(--f-vcr);font-size:.8cqw;letter-spacing:.1em;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.55);padding:.22cqh .55cqw}
+.pdet__kick{margin:0 0 .9cqh;font-family:var(--f-vcr);font-size:.92cqw;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.42)}
+.pdet__title{margin:0;font-size:3.15cqw;line-height:.96;letter-spacing:-.035em;font-weight:400}
+.pdet__sub{margin:1.1cqh 0 0;font-size:1.36cqw;line-height:1.4;color:rgba(255,255,255,.7);text-wrap:pretty}
+.pdet__links{display:flex;flex-wrap:wrap;gap:1.3cqw;margin-top:1.5cqh;font-family:var(--f-vcr);font-size:1.05cqw;letter-spacing:.04em}
+.pdet__links a{border-bottom:1px solid rgba(255,255,255,.32);padding-bottom:.15cqh;transition:opacity .2s}
+.pdet__links a:hover{opacity:.55}
+.pdet__sec{margin-top:2.1cqh}
+.pdet__sec h3{margin:0 0 .55cqh;font-family:var(--f-vcr);font-size:1cqw;font-weight:400;letter-spacing:.11em;text-transform:uppercase;color:rgba(255,255,255,.48)}
+.pdet__sec p{margin:0;font-size:1.34cqw;line-height:1.55;color:rgba(255,255,255,.86);text-wrap:pretty}
+.pdet__tags{display:flex;flex-wrap:wrap;gap:.55cqw;list-style:none;margin:.3cqh 0 0;padding:0}
+.pdet__tags li{border:1px solid rgba(255,255,255,.2);padding:.22cqh .62cqw;font-family:var(--f-vcr);font-size:.82cqw;letter-spacing:.04em;opacity:.72}
+.pdet__foot{display:flex;align-items:center;justify-content:space-between;gap:1.4cqw;margin-top:2.4cqh;padding-top:1.6cqh;border-top:1px solid rgba(255,255,255,.14)}
+.pdet__foot button{appearance:none;background:none;border:1px solid rgba(255,255,255,.3);color:#fff;font-family:var(--f-vcr);font-size:1cqw;letter-spacing:.05em;padding:.65cqh 1cqw;min-height:30px;cursor:pointer;text-transform:lowercase}
+.pdet__foot button:hover{background:#fff;color:#000}
+
+/* resume / experience / about windows */
+.doc{padding:2.2cqw;font-size:1.28cqw;line-height:1.5;color:rgba(255,255,255,.88)}
+.doc h2,.doc h3,.doc h4,.doc p,.doc ul{margin-top:0}
+.doc__head{display:flex;justify-content:space-between;align-items:flex-start;gap:2cqw;border-bottom:1px solid rgba(255,255,255,.22);padding-bottom:1.5cqh;margin-bottom:1.8cqh}
+.doc__name{font-size:2.7cqw;line-height:.98;letter-spacing:-.03em;margin:0}
+.doc__role{margin:.5cqh 0 0;font-family:var(--f-vcr);font-size:1cqw;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.5)}
+.doc__contact{margin:0;text-align:right;font-family:var(--f-vcr);font-size:1cqw;line-height:1.7;letter-spacing:.02em;color:rgba(255,255,255,.66)}
+.doc__contact a{border-bottom:1px solid rgba(255,255,255,.24)}
+.doc__cols{display:grid;grid-template-columns:1fr 1fr;gap:1.4cqw 2.4cqw}
+.doc__sec{min-width:0}
+.doc__sec--wide{grid-column:1/-1}
+.doc__sec h3{margin:0 0 .55cqh;font-family:var(--f-vcr);font-size:1.02cqw;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.58)}
+.doc__sec p{margin:0 0 .8cqh}
+.doc__sec p:last-child{margin-bottom:0}
+.doc__list{list-style:none;margin:0;padding:0}
+.doc__list li{position:relative;padding-left:1.1cqw;margin-bottom:.55cqh}
+.doc__list li::before{content:'·';position:absolute;left:0;opacity:.55}
+.doc__item{margin-bottom:1.25cqh}
+.doc__item:last-child{margin-bottom:0}
+.doc__item b{display:block;font-weight:500}
+.doc__item em{display:block;font-style:normal;font-family:var(--f-vcr);font-size:.94cqw;letter-spacing:.05em;opacity:.55;margin-top:.15cqh}
+.doc__tags{display:flex;flex-wrap:wrap;gap:.45cqw;list-style:none;margin:0;padding:0}
+.doc__tags li{border:1px solid rgba(255,255,255,.18);padding:.16cqh .5cqw;font-family:var(--f-vcr);font-size:.82cqw;opacity:.78}
+.doc__acts{display:flex;flex-wrap:wrap;gap:.8cqw;margin-top:1.8cqh}
+.doc__acts a,.doc__acts button{appearance:none;display:inline-flex;align-items:center;gap:.4cqw;border:1px solid rgba(255,255,255,.34);background:none;color:#fff;padding:.65cqh 1cqw;font-family:var(--f-vcr);font-size:1cqw;letter-spacing:.05em;min-height:30px;cursor:pointer;text-transform:lowercase;transition:background .2s,color .2s}
+.doc__acts a:hover,.doc__acts button:hover{background:#fff;color:#000}
+.doc__note{font-family:var(--f-vcr);font-size:.82cqw;letter-spacing:.05em;opacity:.4;margin-top:1.2cqh}
+
+/* boot splash inside the monitor */
+.os__boot{
+  position:absolute;inset:0;z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.7cqh;
+  background:#040404;color:#fff;transition:opacity .55s var(--ease),visibility .55s;
+}
+.os__boot.is-done{opacity:0;visibility:hidden}
+.os__bootmark{font-family:var(--f-vcr);font-size:4.2cqw;letter-spacing:.08em;line-height:1;animation:os-flick 1.6s steps(1) infinite}
+.os__bootbar{width:24cqw;height:1px;background:rgba(255,255,255,.18);position:relative;overflow:hidden}
+.os__bootbar i{position:absolute;inset:0 100% 0 0;background:#fff;animation:os-load 1.35s var(--ease) forwards}
+.os__boottxt{font-family:var(--f-vcr);font-size:.85cqw;letter-spacing:.14em;text-transform:lowercase;opacity:.42}
+@keyframes os-load{to{right:0}}
+@keyframes os-flick{0%,92%,100%{opacity:1}93%{opacity:.55}94%{opacity:1}96%{opacity:.7}}
+
+/* compact desktop: small projected screen (phones / small tablets) */
+.pc__screen.is-compact .os__top{height:8.4%;font-size:2.45cqw;gap:3cqw;padding:0 2.2cqw}
+.pc__screen.is-compact .os__path{display:none}
+.pc__screen.is-compact .os__wall{top:8.4%;bottom:9.6%}
+.pc__screen.is-compact .os__desk{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:1.1cqh 1cqw;padding:2cqh 2cqw 4.8cqh}
+.pc__screen.is-compact .osicon{max-width:none;padding:.5cqh .4cqw;gap:.55cqh}
+.pc__screen.is-compact .osicon__art{width:8.6cqw;height:8.6cqw;min-width:30px;min-height:30px}
+.pc__screen.is-compact .osicon__t{font-size:2.15cqw}
+.pc__screen.is-compact .osicon__s{font-size:1.65cqw}
+.pc__screen.is-compact .os__task{height:9.6%;font-size:2.15cqw;gap:2.6cqw;padding:0 2.2cqw}
+.pc__screen.is-compact .os__taskmsg{display:none}
+.pc__screen.is-compact .os__start{padding:.2cqh 1.2cqw}
+.pc__screen.is-compact .os__net{font-size:1.9cqw}
+.pc__screen.is-compact .oswin{left:3%;right:3%;top:calc(8.4% + 1.2cqh);bottom:calc(9.6% + 1.2cqh)}
+.pc__screen.is-compact .oswin__bar{font-size:2.3cqw;min-height:6cqh;padding:1cqh 2.2cqw;gap:2cqw}
+.pc__screen.is-compact .oswin__meta{display:none}
+.pc__screen.is-compact .oswin__x,.pc__screen.is-compact .oswin__back{font-size:2.1cqw;min-width:32px;min-height:32px;padding:.7cqh 1.4cqw}
+.pc__screen.is-compact .projlist{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6cqw;padding:1.8cqw}
+.pc__screen.is-compact .prow{gap:.7cqh;padding:1.1cqw;min-height:0}
+.pc__screen.is-compact .prow__idx{left:1.7cqw;top:1.6cqw;font-size:1.45cqw;padding:.18cqh .55cqw}
+.pc__screen.is-compact .prow__name{font-size:2.65cqw}
+.pc__screen.is-compact .prow__sub{font-size:1.85cqw;margin-top:.35cqh}
+.pc__screen.is-compact .prow__tags{font-size:1.45cqw}
+.pc__screen.is-compact .prow__ar{right:1.7cqw;top:1.6cqw;font-size:1.8cqw;padding:.18cqh .5cqw}
+.pc__screen.is-compact .pdet{display:block;padding:2.4cqw}
+.pc__screen.is-compact .pdet__media{margin-bottom:1.6cqh}
+.pc__screen.is-compact .pdet__title{font-size:5.6cqw}
+.pc__screen.is-compact .pdet__sub{font-size:2.6cqw;margin-top:.8cqh}
+.pc__screen.is-compact .pdet__kick{font-size:1.8cqw}
+.pc__screen.is-compact .pdet__links{font-size:2.1cqw;gap:2.4cqw;margin-top:1.1cqh}
+.pc__screen.is-compact .pdet__sec{margin-top:1.8cqh}
+.pc__screen.is-compact .pdet__sec h3{font-size:1.9cqw}
+.pc__screen.is-compact .pdet__sec p{font-size:2.5cqw;line-height:1.55}
+.pc__screen.is-compact .pdet__tags li{font-size:1.8cqw;padding:.3cqh 1cqw}
+.pc__screen.is-compact .pdet__year{font-size:1.8cqw}
+.pc__screen.is-compact .pdet__foot button{font-size:1.9cqw;padding:.7cqh 1.4cqw}
+.pc__screen.is-compact .doc{padding:2.4cqw;font-size:2.45cqw;line-height:1.5}
+.pc__screen.is-compact .doc__head{display:block;margin-bottom:1.4cqh;padding-bottom:1.2cqh}
+.pc__screen.is-compact .doc__name{font-size:5.4cqw}
+.pc__screen.is-compact .doc__role{font-size:2cqw}
+.pc__screen.is-compact .doc__contact{text-align:left;font-size:1.8cqw;margin-top:.7cqh}
+.pc__screen.is-compact .doc__cols{display:block}
+.pc__screen.is-compact .doc__sec{margin-bottom:1.8cqh}
+.pc__screen.is-compact .doc__sec h3{font-size:1.9cqw}
+.pc__screen.is-compact .doc__item b{font-size:2.7cqw}
+.pc__screen.is-compact .doc__item em{font-size:1.8cqw}
+.pc__screen.is-compact .doc__tags li{font-size:1.7cqw}
+.pc__screen.is-compact .doc__acts a,.pc__screen.is-compact .doc__acts button{font-size:2cqw;padding:.7cqh 1.4cqw}
+.pc__screen.is-compact .doc__note{font-size:1.8cqw}
+.pc__screen.is-compact .game{padding:2cqw;gap:1.4cqh}
+.pc__screen.is-compact .game__hud,.pc__screen.is-compact .game__bar{font-size:1.7cqw}
+.pc__screen.is-compact .game__bar button{font-size:1.7cqw;padding:.7cqh 1.4cqw}
+.pc__screen.is-compact .os__bootmark{font-size:7cqw}
+.pc__screen.is-compact .os__bootbar{width:38cqw}
+.pc__screen.is-compact .os__boottxt{font-size:1.8cqw}
+
+/* tiny projected screen (phones) */
+.pc__screen.is-tiny .os__top{height:9.2%;font-size:2.9cqw;gap:2.4cqw;padding:0 2.4cqw}
+.pc__screen.is-tiny .os__wall{top:9.2%;bottom:10.4%}
+.pc__screen.is-tiny .os__desk{gap:.8cqh .7cqw;padding:1.4cqh 1.5cqw 4cqh}
+.pc__screen.is-tiny .osicon{padding:.4cqh .3cqw;gap:.6cqh}
+.pc__screen.is-tiny .osicon__art{width:9.5cqw;height:9.5cqw;min-width:30px;min-height:30px}
+.pc__screen.is-tiny .osicon__t{font-size:2.6cqw}
+.pc__screen.is-tiny .osicon__s{font-size:1.95cqw}
+.pc__screen.is-tiny .os__task{height:10.4%;font-size:2.55cqw;gap:2cqw;padding:0 2.4cqw}
+.pc__screen.is-tiny .os__start{padding:.2cqh 1.4cqw}
+.pc__screen.is-tiny .os__net{font-size:2.3cqw}
+.pc__screen.is-tiny .projlist{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pc__screen.is-tiny .os__bootmark{font-size:8.5cqw}
+.pc__screen.is-tiny .os__bootbar{width:44cqw}
+.pc__screen.is-tiny .os__boottxt{font-size:2.2cqw}
+
+/* graceful degradation for very short desktop windows */
+@media (max-height:520px){
+  .tech__hint{display:none}
+}
+
+/* ---- 03 about ---- */
+.about{height:100svh;display:grid;place-items:center}
+.el--cd-a{left:-5.99%;top:-23.61%;width:41.35%}
+.el--cd-b{left:82.08%;top:27%;width:29.90%}
+.lay--abouth{left:50%;top:26%;transform:translate(-50%,var(--ty,0));font-family:var(--f-vcr);font-size:3.3cqw;letter-spacing:.06em}
+.lay--bio{
+  left:50%;top:37.5%;width:46%;margin-left:-23%;
+  font-size:1.78cqw;line-height:1.42;letter-spacing:0;
+  text-align:left;hyphens:manual;-webkit-hyphens:manual;
+  text-wrap:pretty;overflow-wrap:break-word;
+}
+.lay--bio p{margin:0}
+.lay--bio p+p{margin-top:.85em}
+
+/* ---- 04 contact ---- */
+.contact{height:100svh;display:grid;place-items:center}
+.contact .stage{top:auto;bottom:0;margin-block:0;--vtop:calc(100% - 100svh);--vbot:100%}
+.el--cards{
+  left:40.00%;top:27%;width:20%;
+  transform:translateY(var(--ty,0));
+}
+/* the words are anchored to the handset, not to the page: "contact" hangs off
+   its left edge and "me." off its right, so the gap holds at any font width */
+/* small background stickers */
+.el--star-c{left:5%;top:7%;width:8%}
+.el--cd-c{left:84%;top:61%;width:8%}
+.lay--contact{left:auto;right:61.4%;top:41%;font-size:3.78cqw;letter-spacing:.02em;white-space:nowrap;text-align:right}
+.lay--me{left:61.4%;top:41%;font-size:3.78cqw;white-space:nowrap;letter-spacing:-.02em}
+.lay--links{
+  left:50%;top:89.7%;transform:translate(-50%,var(--ty,0));
+  display:flex;align-items:center;gap:2.2rem;
+  font-size:16px;line-height:24px;letter-spacing:0;text-align:center;
+}
+.lay--links a{display:inline-flex;align-items:center;gap:.55rem;color:var(--on-dark);text-decoration:none;transition:opacity .25s var(--ease)}
+.lay--links a:hover{opacity:.55}
+.lay--links .ico{width:26px;height:26px;display:block;flex:none}
+
+/* ============ MOTION ============ */
+.el,.lay{will-change:transform}
+.rev{opacity:0;filter:blur(6px)}
+.rev.is-shown{opacity:1;filter:none;visibility:visible;
+  transition:opacity 1.1s var(--ease),filter 1.1s var(--ease)}
+.el.rev{filter:invert(var(--el-inv)) blur(9px)}
+.el.rev.is-shown{filter:invert(var(--el-inv));
+  transition:opacity 1.1s var(--ease),filter 1.1s var(--ease)}
+
+[data-rise]{opacity:0;transform:translateY(18px);filter:blur(6px)}
+.is-lit [data-rise]{opacity:1;transform:none;filter:none;transition:opacity .9s var(--ease) .1s,transform 1s var(--ease) .1s,filter .9s var(--ease) .1s}
+
+/* ============ NARROW SCREENS ============ */
+@media (max-width:820px), (orientation:portrait) and (max-width:1100px){
+  /* tall enough to hold the composed layers on short landscape phones too */
+  .hero,.about,.contact{height:auto;min-height:max(100svh,600px);place-items:center}
+  .stage,.contact .stage{
+    position:relative;inset:auto;margin:0;translate:none;
+    width:100%;height:auto;min-height:max(100svh,600px);container-type:normal;
+    -webkit-mask-image:none;mask-image:none;
+  }
+  .lay--musa{left:7%;top:33%;font-size:clamp(2.9rem,11.5vw,6.2rem)}
+  .lay--khan{left:auto;right:6%;top:55%;font-size:clamp(2.9rem,11.5vw,6.2rem)}
+  .el--vinyl{left:24%;top:44%;width:30%}
+  .el--star-a{left:56%;top:0;width:52%}
+  .el--star-b{left:-28%;top:66%;width:90%}
+  .lay--abouth{left:50%;top:17%;transform:translate(-50%,var(--ty,0));font-size:clamp(1.4rem,6.6vw,3rem);letter-spacing:.05em}
+  .lay--bio{left:6%;top:30%;width:88%;margin-left:0;font-size:clamp(15px,3.8vw,26px);line-height:1.5;text-align:left}
+  .el--cd-a{left:-26%;top:-8%;width:56%}
+  .el--cd-b{left:70%;top:76%;width:40%}
+  .lay--contact{left:auto;right:65%;top:40%;font-size:clamp(1.5rem,7.6vw,5rem);letter-spacing:.02em;text-align:right}
+  .lay--me{left:65%;top:40%;font-size:clamp(1.5rem,7.6vw,5rem)}
+  .lay--links{left:50%;top:82%;gap:clamp(.9rem,4vw,2.2rem)}
+  .lay--links a{padding:.55rem .35rem;border-radius:2px;touch-action:manipulation}
+  .lay--links .ico{width:28px;height:28px}
+  .el--cards{left:37%;top:36%;width:26%}
+  .el--star-c{left:3%;top:2%;width:18%}
+  .el--cd-c{left:74%;top:70%;width:18%}
+  .el--tech{right:-5%;top:5%;width:18vw}
+  .el--spark-a{left:56%;top:74%;width:14%}
+  .el--spark-b{left:78%;top:3%;width:12%}
+  .el--spark-c{left:74%;top:6%;width:14%}
+  .el--spark-d{left:6%;top:74%;width:14%}
+  .el--flower{width:130%;height:auto;left:-15%;top:22%}
+  /* keep the dotted backdrop behind the type readable on a phone */
+  .machine:not(.is-tech) .stage{opacity:.32}
+  /* the flower stage must stay out of flow, or it eats the whole
+     100svh column and the TV stage collapses to zero on phones */
+  .machine .stage{
+    position:absolute;inset:0;margin:0;translate:none;
+    width:100%;height:100%;min-height:0;container-type:normal;
+    -webkit-mask-image:none;mask-image:none;
+  }
+  .machine{height:100svh}
+  .machine.is-tech{height:100svh}
+  .tech__hint{bottom:calc(env(safe-area-inset-bottom,0px) + .9rem);font-size:10px;opacity:.34}
+  .pc__screen.is-modal{
+    position:fixed!important;left:0!important;top:0!important;
+    width:100vw!important;height:100svh!important;z-index:300;box-shadow:none;
+    transform:none!important;transform-origin:50% 50%!important;
+  }
+  .pc__screen.is-modal .os__top{
+    height:calc(env(safe-area-inset-top,0px) + 44px);min-height:44px;
+    padding:env(safe-area-inset-top,0px) 14px 0;gap:10px;
+    font-size:11px;letter-spacing:.07em;
+  }
+  .pc__screen.is-modal .os{inset:0}
+  .pc__screen.is-modal .os__path{display:block;font-size:10px;opacity:.5}
+  .pc__screen.is-modal .os__wall{top:calc(env(safe-area-inset-top,0px) + 44px);bottom:calc(env(safe-area-inset-bottom,0px) + 42px)}
+  .pc__screen.is-modal .os__desk{display:none}
+  .pc__screen.is-modal .os__task{
+    margin-top:auto;
+    height:calc(env(safe-area-inset-bottom,0px) + 42px);min-height:42px;
+    padding:0 14px env(safe-area-inset-bottom,0px);font-size:10px;
+  }
+  .pc__screen.is-modal .os__taskmsg{display:block;font-size:9px}
+  .pc__screen.is-modal .os__start{font-size:10px;padding:3px 7px}
+  .pc__screen.is-modal .oswin{
+    left:10px;right:10px;
+    top:calc(env(safe-area-inset-top,0px) + 52px);
+    bottom:calc(env(safe-area-inset-bottom,0px) + 50px);
+  }
+  .pc__screen.is-modal .oswin__bar{min-height:40px;padding:7px 10px;gap:8px;font-size:11px}
+  .pc__screen.is-modal .oswin__meta{display:none}
+  .pc__screen.is-modal .oswin__x,.pc__screen.is-modal .oswin__back{
+    font-size:12px;min-width:36px;min-height:36px;padding:6px 9px;
+  }
+  .pc__screen.is-modal .projlist{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:10px}
+  .pc__screen.is-modal .prow{padding:8px;gap:7px;min-height:0}
+  .pc__screen.is-modal .prow__name{font-size:15px}
+  .pc__screen.is-modal .prow__sub{font-size:11px;margin-top:3px;-webkit-line-clamp:2}
+  .pc__screen.is-modal .prow__tags{font-size:9px}
+  .pc__screen.is-modal .prow__idx{display:block;left:13px;top:13px;font-size:9px;padding:2px 5px}
+  .pc__screen.is-modal .prow__ar{right:13px;top:13px;font-size:11px;padding:2px 5px}
+  .pc__screen.is-modal .pdet{display:block;padding:12px}
+  .pc__screen.is-modal .pdet__media{margin-bottom:16px}
+  .pc__screen.is-modal .pdet__title{font-size:34px}
+  .pc__screen.is-modal .pdet__sub{font-size:15px;line-height:1.45;margin-top:8px}
+  .pc__screen.is-modal .pdet__kick{font-size:10px;margin-bottom:6px}
+  .pc__screen.is-modal .pdet__links{gap:14px;margin-top:12px;font-size:11px}
+  .pc__screen.is-modal .pdet__links a{display:inline-block;padding:.4rem 0}
+  .pc__screen.is-modal .pdet__sec{margin-top:18px}
+  .pc__screen.is-modal .pdet__sec h3{font-size:10px;margin-bottom:5px}
+  .pc__screen.is-modal .pdet__sec p{font-size:15px;line-height:1.6}
+  .pc__screen.is-modal .pdet__tags{gap:6px}
+  .pc__screen.is-modal .pdet__tags li{font-size:10px;padding:4px 7px}
+  .pc__screen.is-modal .pdet__year{font-size:10px;padding:3px 6px}
+  .pc__screen.is-modal .pdet__foot{margin-top:20px;padding-top:14px}
+  .pc__screen.is-modal .pdet__foot button{font-size:11px;padding:7px 10px;min-height:36px}
+  .pc__screen.is-modal .doc{padding:14px 16px;font-size:14px;line-height:1.55}
+  .pc__screen.is-modal .doc__head{display:block;margin-bottom:12px;padding-bottom:12px}
+  .pc__screen.is-modal .doc__name{font-size:30px}
+  .pc__screen.is-modal .doc__role{font-size:10px;margin-top:6px}
+  .pc__screen.is-modal .doc__contact{text-align:left;margin-top:10px;font-size:10px;line-height:1.8}
+  .pc__screen.is-modal .doc__cols{display:block}
+  .pc__screen.is-modal .doc__sec{margin-bottom:12px}
+  .pc__screen.is-modal .doc__sec h3{font-size:10px;margin-bottom:6px}
+  .pc__screen.is-modal .doc__list li{padding-left:12px;margin-bottom:6px}
+  .pc__screen.is-modal .doc__item b{font-size:15px}
+  .pc__screen.is-modal .doc__item em{font-size:10px;margin-top:2px}
+  .pc__screen.is-modal .doc__tags{gap:5px}
+  .pc__screen.is-modal .doc__tags li{font-size:10px;padding:3px 6px}
+  .pc__screen.is-modal .doc__acts{gap:8px;margin-top:8px}
+  .pc__screen.is-modal .doc__acts a,.pc__screen.is-modal .doc__acts button{font-size:11px;padding:7px 10px;min-height:38px}
+  .pc__screen.is-modal .doc__note{font-size:10px}
+  .pc__screen.is-modal .game{justify-content:flex-start;padding:18px 10px 10px;gap:12px}
+  .pc__screen.is-modal .game__screen{max-height:none}
+  .pc__screen.is-modal .game__hud{left:8px;right:8px;top:6px;font-size:9px}
+  .pc__screen.is-modal .game__bar{font-size:10px;gap:8px;flex-wrap:wrap}
+  .pc__screen.is-modal .game__bar button{font-size:10px;padding:7px 10px;min-height:38px}
+  .pc__screen.is-modal .game__keys{width:100%;text-align:left;margin-left:0}
+  .pc__screen.is-modal .os__bootmark{font-size:34px}
+  .pc__screen.is-modal .os__bootbar{width:180px}
+  .pc__screen.is-modal .os__boottxt{font-size:10px}
+  body.is-os-modal{overflow:hidden}
+  body.is-os-modal .mnav,
+  body.is-os-modal .ctl{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+  /* the fixed control stack becomes the menu on narrow screens */
+  .mnav{
+    display:flex;position:fixed;z-index:120;
+    top:calc(env(safe-area-inset-top,0px) + .65rem);
+    right:max(var(--gutter),env(safe-area-inset-right,0px));
+    align-items:center;gap:.55rem;min-height:44px;
+    padding:.5rem .68rem .5rem .78rem;
+    border:1px solid var(--trk);border-radius:2px;background:var(--dark);
+    background:color-mix(in srgb,var(--dark) 90%,transparent);
+    color:var(--on-dark);cursor:pointer;
+    font-family:var(--f-vcr);font-size:11px;letter-spacing:.14em;
+    text-transform:lowercase;touch-action:manipulation;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .mnav:active{opacity:.55}
+  .ctl{
+    inset:0;z-index:96;
+    flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;
+    padding:calc(env(safe-area-inset-top,0px) + 4.4rem)
+            max(var(--gutter),env(safe-area-inset-right,0px))
+            calc(env(safe-area-inset-bottom,0px) + 1.4rem)
+            max(var(--gutter),env(safe-area-inset-left,0px));
+    background:var(--dark);color:var(--on-dark);
+    mix-blend-mode:normal;
+    overflow-y:auto;overscroll-behavior:contain;
+    opacity:0;visibility:hidden;pointer-events:none;
+    transition:opacity .35s var(--ease),visibility .35s;
+  }
+  .is-lit .ctl{opacity:0}
+  body.is-menu .ctl{opacity:1;visibility:visible;pointer-events:auto}
+  .ctl__brand,.ctl__nav,.ctl__acts{
+    opacity:0;transform:translateY(12px);
+    transition:opacity .45s var(--ease),transform .45s var(--ease);
+  }
+  body.is-menu .ctl__brand,body.is-menu .ctl__nav,body.is-menu .ctl__acts{opacity:1;transform:none}
+  body.is-menu .ctl__nav{transition-delay:.06s}
+  body.is-menu .ctl__acts{transition-delay:.12s}
+  .ctl__brand{
+    display:block;margin:0 0 1.6rem;font-size:1.02rem;font-style:italic;
+    letter-spacing:-.01em;opacity:.85;
+  }
+  .ctl__nav{display:flex;flex-direction:column}
+  .ctl__nav a{
+    display:flex;align-items:baseline;justify-content:space-between;gap:1rem;
+    padding:.42rem 0 .38rem;border-top:1px solid var(--trk);
+    font-size:clamp(2rem,10.5vw,4.4rem);line-height:1.04;letter-spacing:-.03em;
+    touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+  }
+  .ctl__nav a:last-child{border-bottom:1px solid var(--trk)}
+  .ctl__nav a:active{opacity:.55}
+  .ctl__nav i{
+    font-style:normal;font-family:var(--f-vcr);font-size:.7rem;
+    letter-spacing:.08em;opacity:.45;flex:none;
+  }
+  .ctl__acts{
+    display:grid;grid-template-columns:1fr 1fr;gap:0 1.25rem;
+    margin-top:auto;padding-top:1rem;border-top:1px solid var(--trk);
+  }
+  .ctl__b{
+    display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+    width:100%;min-height:46px;padding:.72rem 0;border-bottom:1px solid var(--trk);
+    color:var(--on-dark);font-size:14px;text-align:left;
+    touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+  }
+  .ctl__b::after{display:none}
+  .ctl__b:active{opacity:.55}
+  .ctl__b--music{
+    display:grid;grid-template-columns:24px 1fr;grid-template-rows:auto auto;
+    align-items:center;justify-content:initial;column-gap:.55rem;row-gap:1px;
+    padding:.5rem 0;
+  }
+  .ctl__b--music .ico-note{width:22px;height:22px;margin:0;grid-row:1/3;align-self:center}
+  .ctl__txt{display:inline;font-size:14px}
+  .ctl__sub{
+    display:block;font-family:var(--f-vcr);font-size:9.5px;line-height:1.2;
+    letter-spacing:.06em;opacity:.5;text-align:left;
+  }
+  .ctl__tip{display:none}
+  .tvui{bottom:calc(env(safe-area-inset-bottom,0px) + 1.5rem);gap:1.6rem}
+  .tvbtn{font-size:16px;padding:.7rem .15rem;min-height:44px;touch-action:manipulation}
+  .rail{bottom:calc(env(safe-area-inset-bottom,0px) + 1.5rem)}
+  .rail b{font-size:1.55rem}
+  .rail__open{width:44px;height:44px;touch-action:manipulation}
+  .machine__stage{margin-bottom:0}
+  .el,.lay{will-change:auto}
+}
+
+/* phones: a tighter, more deliberately composed hero and contact */
+@media (max-width:560px){
+  .lay--musa{top:32%}
+  .lay--khan{top:55%}
+  .el--vinyl{left:24%;top:43%;width:32%}
+  .el--star-a{width:50%}
+  .el--star-b{width:86%}
+  .lay--contact,.lay--me{font-size:clamp(1.55rem,8.4vw,2.9rem)}
+  .lay--links{top:82%}
+  .tvui{left:auto;right:max(var(--gutter),env(safe-area-inset-right,0px));transform:none}
+  .projects{padding-top:clamp(6.5rem,17vh,8rem)}
+}
+
+/* short landscape phones: keep the hero in the first view and let the menu
+   breathe without turning into a long scroll */
+@media (orientation:landscape) and (max-height:560px) and (max-width:820px){
+  .lay--musa{top:26%}
+  .el--vinyl{top:36%}
+  .lay--khan{top:47%}
+  .ctl{padding-top:calc(env(safe-area-inset-top,0px) + 3rem)}
+  .ctl__brand{margin-bottom:.4rem}
+  .ctl__nav a{font-size:clamp(1.4rem,5vw,2.1rem);padding:.28rem 0 .24rem}
+  .ctl__acts{padding-top:.5rem}
+  .ctl__b{min-height:40px;padding:.35rem 0}
+  .ctl__b--music{padding:.3rem 0}
+}
+
+/* touch: no hover-only affordances, larger hit areas, no cursor furniture */
+@media (hover:none),(pointer:coarse){
+  .trk,.typetrack{display:none!important}
+  .pr a:hover{opacity:1}
+  .pr a:active{opacity:.55}
+  .pr a:hover .pr__ar{transform:none;opacity:.8}
+  .pr a:active .pr__ar{transform:translate(2px,-2px);opacity:1}
+  .rail__open:hover{background:none;color:inherit;transform:none}
+  .rail__open:active{background:var(--on-dark);color:var(--dark);transform:translate(2px,-2px)}
+  .lay--links a:hover{opacity:1}
+  .lay--links a:active{opacity:.55}
+  .tvbtn:hover::after{right:100%}
+  .tvbtn:active{opacity:.6}
+  .ctl__b:hover::after{right:100%}
+  #tvCanvas{cursor:default}
+}
+
+/* touch tablets still use the desktop composition — keep its controls thumb-sized */
+@media (pointer:coarse) and (min-width:821px){
+  .ctl__b{padding:9px 0}
+  .tvbtn{padding:10px 2px;min-height:44px}
+  .rail__open{width:44px;height:44px}
+  .lay--links a{padding:.5rem .35rem;touch-action:manipulation}
+  .lay--links .ico{width:28px;height:28px}
+  .pc__screen .oswin__x,
+  .pc__screen .oswin__back{min-width:40px;min-height:40px}
+  .pc__screen .pdet__foot button,
+  .pc__screen .doc__acts a,
+  .pc__screen .doc__acts button{min-height:40px}
+  .pc__screen .pdet__links a,
+  .pc__screen .doc__contact a{display:inline-block;padding:.45rem .1rem}
+  .pc__screen .prow{min-height:56px}
+}
+
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .cue i::after,.rail.is-swap b,.tvcount.is-swap b,.os__wall::after,.os__net i,.os__bootmark,.pc__screen::before{animation:none}
+  .el--star-a,.el--star-b,.el--flower,.el--vinyl,.el--cards{animation:none;transform:translateY(var(--ty,0))}
+  .el--vinyl{transform:perspective(1200px) translateY(var(--ty,0)) rotate(-7deg) rotateY(22deg) rotateX(7deg)}
+  .el--cards{transform:translateY(var(--ty,0))}
+  .rev,.projects.rev{opacity:1;filter:none;visibility:visible;transition:none}
+  .el.rev,.el.rev.is-shown{opacity:1;filter:invert(var(--el-inv));transition:none}
+  .projects.rev.is-shown .pr{animation:none}
+  .el,.lay{--ty:0 !important}
+  [data-rise]{opacity:1;transform:none;filter:none;transition:none}
+  .lay--links a,.rail__open,.ctl__b::after,.tvbtn::after{transition:none}
+  .ctl,.ctl__brand,.ctl__nav,.ctl__acts,.mnav__i i{transition:none}
+}
+</style>
+<noscript><style>.boot{display:none}body.is-booting{overflow:auto}.ctl{opacity:1}.stage[data-rise]{opacity:1;transform:none;filter:none}@media (max-width:820px),(orientation:portrait) and (max-width:1100px){.ctl{display:none}}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Musa Khan",
+  "jobTitle": ["Graphic Designer", "Developer"],
+  "email": "mailto:musakhan.io2609@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Delhi", "addressCountry": "IN" },
+  "sameAs": ["https://instagram.com/_musssssaa", "https://github.com/Musa2609"],
+  "knowsAbout": ["Graphic Design", "Typography", "Web Development", "Machine Learning"]
+}
+</script>
+</head>
+<body class="is-booting" data-portfolio="design">
+
+<noscript><p class="nojs">The interactive poster viewer needs JavaScript. Everything else is below, or email <a href="mailto:musakhan.io2609@gmail.com">musakhan.io2609@gmail.com</a>.</p></noscript>
+
+<div class="backdrop" aria-hidden="true"></div>
+
+<div id="boot" class="boot" aria-hidden="true">
+  <div class="boot__word">MUSA</div>
+  <div class="boot__bar"><span id="bootFill"></span></div>
+  <div class="boot__pct" id="bootPct">000</div>
+</div>
+
+<button class="mnav" id="navToggle" type="button" aria-expanded="false" aria-controls="ctl" aria-label="Open menu">
+  <span class="mnav__t" aria-hidden="true">menu</span>
+  <span class="mnav__i" aria-hidden="true"><i></i><i></i></span>
+</button>
+
+<nav class="ctl" id="ctl" aria-label="Portfolio controls">
+  <p class="ctl__brand" aria-hidden="true">musa khan.</p>
+  <div class="ctl__nav">
+    <a href="#hero" data-nav><span>index</span><i aria-hidden="true">01</i></a>
+    <a href="#work" data-nav><span>work</span><i aria-hidden="true">02</i></a>
+    <a href="#about" data-nav><span>about</span><i aria-hidden="true">03</i></a>
+    <a href="#contact" data-nav><span>contact</span><i aria-hidden="true">04</i></a>
+  </div>
+  <div class="ctl__acts">
+    <button class="ctl__b" id="invertToggle" type="button" aria-pressed="false">invert<span class="ctl__sub" id="invertSub" aria-hidden="true">off</span></button>
+    <button class="ctl__b ctl__b--music" id="soundToggle" type="button" aria-pressed="false" aria-label="Toggle background music">
+      <svg class="ico-note" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/><path fill="currentColor" d="M19 6v9.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V6h-2z" opacity=".55"/></svg>
+      <span class="ctl__txt" aria-hidden="true">music</span>
+      <span class="ctl__sub" id="soundSub" aria-hidden="true">off</span>
+      <span class="ctl__tip" id="soundTip" aria-hidden="true">music off</span>
+    </button>
+    <a class="ctl__b" id="switchPortfolio" href="#tech">tech portfolio ↗</a>
+    <a class="ctl__b" id="resumeBtn" href="assets/Musa_Khan_Resume_Graphic_Designing.pdf" target="_blank" rel="noopener" aria-label="Resume, graphic design (PDF, opens in a new tab)">resume ↗</a>
+  </div>
+</nav>
+
+<main id="top">
+
+<!-- ============ 01 · FRONT ============ -->
+<section class="sec sec--dark hero" id="hero">
+  <div class="stage" data-rise>
+    <img src="assets/el/star-a.png" alt="" class="el el--star-a" aria-hidden="true" />
+    <img src="assets/el/star-b.png" alt="" class="el el--star-b" aria-hidden="true" />
+      <video class="el el--vinyl" aria-hidden="true" autoplay muted loop playsinline disablepictureinpicture preload="auto" poster="assets/el/vinyl-poster.jpg"><source src="assets/el/vinyl.webm" type="video/webm" /><source src="assets/el/vinyl.mp4" type="video/mp4" /></video>
+    <img src="assets/el/cd-a.png" alt="" class="el el--spark-a" aria-hidden="true" loading="lazy" decoding="async" />
+    <h1 class="lay lay--musa" aria-label="Musa Khan">musa</h1>
+    <p class="lay lay--khan" aria-hidden="true">khan.</p>
+  </div>
+</section>
+
+<!-- ============ 02 · WORK ============ -->
+<section class="sec sec--dark machine" id="work" tabindex="-1">
+  <div class="stage" aria-hidden="true">
+    <img src="assets/el/flower.png" alt="" class="el el--flower" loading="lazy" decoding="async" />
+    <img src="assets/el/star-a.png" alt="" class="el el--spark-b" aria-hidden="true" loading="lazy" decoding="async" />
+  </div>
+
+  <div class="machine__stage" id="designWork">
+    <canvas id="tvCanvas" role="application" tabindex="0"
+      aria-label="Interactive CRT television showing Musa Khan's posters. Use the left and right arrow keys, or the prev and next buttons, to change poster. Drag to rotate the set."></canvas>
+    <img class="tvfallback" id="tvFallback" src="assets/posters/01.jpg" alt="Poster from Musa Khan's design portfolio" hidden />
+    <div class="machine__loading" id="tvLoading"><i class="spin" aria-hidden="true"></i></div>
+    <div class="tvui" id="tvui">
+      <span class="tvcount sr-only" id="tvcount" aria-live="polite" aria-atomic="true"><b id="tvIdx">01</b> / <span id="tvTot">08</span></span>
+      <button class="tvbtn" id="prevPoster" type="button" aria-controls="tvCanvas" aria-label="Previous poster">prev</button>
+      <button class="tvbtn" id="nextPoster" type="button" aria-controls="tvCanvas" aria-label="Next poster">next ↗</button>
+    </div>
+  </div>
+
+  <div class="tech" id="techWork" hidden>
+    <h2 class="sr-only">Musa Khan — tech portfolio desktop</h2>
+    <div class="tech__scene" id="techScene">
+      <canvas id="pcCanvas" aria-hidden="true"></canvas>
+      <div class="pc__fallback" id="pcFallback" aria-hidden="true"></div>
+
+      <div class="pc__screen" id="pcScreen">
+        <div class="os" id="os">
+          <div class="os__boot" id="osBoot" aria-hidden="true">
+            <div class="os__bootmark">MUSA.OS</div>
+            <div class="os__bootbar"><i></i></div>
+            <div class="os__boottxt">loading desktop</div>
+          </div>
+
+          <header class="os__top">
+            <span class="os__brand">MUSA.OS <b>1.0</b></span>
+            <span class="os__path" id="osPath">~/desktop</span>
+            <span class="os__clock" id="osClock">--:--</span>
+          </header>
+
+          <div class="os__wall" aria-hidden="true"></div>
+
+          <main class="os__desk" aria-label="Desktop icons">
+            <button class="osicon" type="button" data-app="projects" aria-haspopup="dialog">
+              <span class="osicon__art" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h6l1.8 2H21v10.5H3z"/><path d="M3 7v12.5"/></svg></span>
+              <span class="osicon__t">projects</span><span class="osicon__s">06</span>
+            </button>
+            <button class="osicon" type="button" data-app="resume" aria-haspopup="dialog">
+              <span class="osicon__art" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg></span>
+              <span class="osicon__t">resume</span><span class="osicon__s">pdf</span>
+            </button>
+            <button class="osicon" type="button" data-app="experience" aria-haspopup="dialog">
+              <span class="osicon__art" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="12"/><path d="M9 7V5h6v2M3 12h18"/></svg></span>
+              <span class="osicon__t">experience</span><span class="osicon__s">cv</span>
+            </button>
+            <button class="osicon" type="button" data-app="game" aria-haspopup="dialog">
+              <span class="osicon__art" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 8h10l3 4v5.5a2.5 2.5 0 0 1-4.3 1.7L14 17.5h-4l-1.7 1.7A2.5 2.5 0 0 1 4 17.5V12z"/><path d="M8 11v4M6 13h4M16.5 12.2h.01M18 14h.01"/></svg></span>
+              <span class="osicon__t">musa.run</span><span class="osicon__s">game</span>
+            </button>
+            <a class="osicon osicon--out" href="https://github.com/Musa2609" target="_blank" rel="noopener" aria-label="GitHub, Musa2609 (opens in a new tab)">
+              <span class="osicon__art osicon__art--brand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></span>
+              <span class="osicon__t">github</span><span class="osicon__s">↗</span>
+            </a>
+            <a class="osicon osicon--out" href="https://www.linkedin.com/in/musakhan2609/" target="_blank" rel="noopener" aria-label="LinkedIn, Musa Khan (opens in a new tab)">
+              <span class="osicon__art osicon__art--brand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0M.4 8.2h4.2V24H.4zM8.2 8.2h4v2.1h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 3 5.3 6.9V24h-4.2v-7.8c0-1.9 0-4.3-2.6-4.3s-3 2-3 4.1V24H8.2z"/></svg></span>
+              <span class="osicon__t">linkedin</span><span class="osicon__s">↗</span>
+            </a>
+            <button class="osicon" type="button" data-app="about" aria-haspopup="dialog">
+              <span class="osicon__art" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 5l6 6-6 6M12 17h7"/></svg></span>
+              <span class="osicon__t">about.txt</span><span class="osicon__s">read</span>
+            </button>
+          </main>
+
+          <footer class="os__task">
+            <span class="os__start" aria-hidden="true">▚ start</span>
+            <span class="os__taskmsg" id="osMsg" aria-live="polite">select an icon to open</span>
+            <span class="os__net"><i aria-hidden="true"></i> online</span>
+          </footer>
+
+          <div class="os__shade" id="osShade" hidden></div>
+
+          <section class="oswin" id="winProjects" data-win="projects" role="dialog" aria-labelledby="winProjectsTitle" hidden>
+            <header class="oswin__bar">
+              <button class="oswin__back" id="projBack" type="button" hidden>← back</button>
+              <span class="oswin__title" id="winProjectsTitle">projects/</span>
+              <span class="oswin__meta" id="projCount">06 entries</span>
+              <button class="oswin__x" type="button" data-close aria-label="Close projects window">×</button>
+            </header>
+            <div class="oswin__body" id="projListWrap">
+              <div class="projlist" id="projList"></div>
+            </div>
+            <div class="oswin__body" id="projDetailWrap" hidden></div>
+          </section>
+
+          <section class="oswin" id="winResume" data-win="resume" role="dialog" aria-labelledby="winResumeTitle" hidden>
+            <header class="oswin__bar">
+              <span class="oswin__title" id="winResumeTitle">resume.pdf</span>
+              <span class="oswin__meta">musa khan · 2026</span>
+              <button class="oswin__x" type="button" data-close aria-label="Close resume window">×</button>
+            </header>
+            <div class="oswin__body">
+              <article class="doc">
+                <div class="doc__head">
+                  <div><h2 class="doc__name">Musa Khan</h2><p class="doc__role">Full-Stack Software Engineer</p></div>
+                  <p class="doc__contact">Karol Bagh, New Delhi · +91 92171 06217<br><a href="mailto:musakhan.io2609@gmail.com">musakhan.io2609@gmail.com</a><br><a href="https://musa-portfolio-eta.vercel.app/" target="_blank" rel="noopener">portfolio ↗</a> · <a href="https://github.com/Musa2609" target="_blank" rel="noopener">github ↗</a></p>
+                </div>
+                <div class="doc__cols">
+                  <section class="doc__sec doc__sec--wide">
+                    <h3>summary</h3>
+                    <p>Full-Stack Software Engineer with hands-on experience building scalable, production-ready web applications using React, Node.js, FastAPI, MongoDB, and Firebase. Proven ability to ship real-time, data-intensive systems spanning computer vision, low-bandwidth neural audio communication, and hybrid quantum-classical machine learning. Strong foundation in secure REST API design, WebSocket architecture, and clean, user-centric interfaces.</p>
+                  </section>
+                  <section class="doc__sec">
+                    <h3>technical skills</h3>
+                    <ul class="doc__list">
+                      <li><b>Languages:</b> Python, JavaScript, C, C++, SQL</li>
+                      <li><b>Frameworks &amp; databases:</b> React, Node.js, Express.js, FastAPI, MongoDB, Supabase, Firebase</li>
+                      <li><b>ML &amp; quantum:</b> scikit-learn, PyTorch, PennyLane</li>
+                      <li><b>Tools:</b> Git, Docker, JWT, REST APIs, WebSockets, Tailwind CSS</li>
+                    </ul>
+                  </section>
+                  <section class="doc__sec">
+                    <h3>education</h3>
+                    <div class="doc__item"><b>B.Tech — Electronics &amp; Communication Engineering (VLSI)</b><em>Maharaja Agrasen Institute of Technology · Aug 2025 — present</em><p>Current CPI: 8.9. Coursework: OOP, data structures, web development.</p></div>
+                    <div class="doc__item"><b>Class 12 (PCM)</b><em>Salwan Public School · 2024 — 2025</em><p>92%. Coursework: probability, calculus, Python, organic chemistry, semiconductor electronics.</p></div>
+                  </section>
+                  <section class="doc__sec doc__sec--wide">
+                    <h3>selected projects</h3>
+                    <div class="doc__item"><b>Escalation Risk Engine</b><em>April 2026</em><ul class="doc__list"><li>Real-time computer vision system using YOLOv8, DeepSORT, FastAPI, React, MongoDB, WebSockets, and Docker.</li><li>Behavioural risk scoring from motion variance, directional entropy, and acceleration spikes.</li><li>Live monitoring dashboard with WebSocket alerts and structured event logging for audit trails.</li></ul></div>
+                    <div class="doc__item"><b>iTantra — Multilingual TTS/STT Neural Transceiver</b><em>2026</em><ul class="doc__list"><li>Low-bandwidth neural audio pipeline using Meta EnCodec and ggwave acoustic transmission.</li><li>Audio tensor/PCM processing, serialization, packetization, CRC32 validation, error protection, and retry-based recovery.</li></ul></div>
+                    <div class="doc__item"><b>Project Qure — Hybrid Quantum-Classical Disease Detection</b><em>2026</em><ul class="doc__list"><li>Disease prediction combining classical ML with hybrid quantum-classical models using scikit-learn, PyTorch, and PennyLane.</li><li>Preprocessing, scaling, PCA, quantum angle encoding, reproducible artifacts and train/test pipelines.</li></ul></div>
+                  </section>
+                  <section class="doc__sec">
+                    <h3>certifications</h3>
+                    <ul class="doc__list"><li>AI/ML Program — IIT Delhi</li><li>Data Science Certification — Harvard Online</li><li>SQL Certification — IBM</li></ul>
+                  </section>
+                  <section class="doc__sec">
+                    <h3>work experience</h3>
+                    <div class="doc__item"><b>Digital Operations Associate — Jaala</b><em>digital operations</em></div>
+                    <div class="doc__item"><b>Digital Operations Associate — InAmigo Foundations</b><em>digital operations</em></div>
+                    <div class="doc__item"><b>Operations Team Member — Rocksports</b><em>operations</em></div>
+                  </section>
+                </div>
+                <div class="doc__acts">
+                  <a href="assets/Musa_Khan_Resume.pdf" target="_blank" rel="noopener">open pdf ↗</a>
+                  <a href="assets/Musa_Khan_Resume.pdf" download>download</a>
+                  <button type="button" data-app="experience">experience →</button>
+                </div>
+                <p class="doc__note">last updated 2026 · full CV in the PDF</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="oswin" id="winExperience" data-win="experience" role="dialog" aria-labelledby="winExperienceTitle" hidden>
+            <header class="oswin__bar">
+              <span class="oswin__title" id="winExperienceTitle">experience/</span>
+              <span class="oswin__meta">roles · education</span>
+              <button class="oswin__x" type="button" data-close aria-label="Close experience window">×</button>
+            </header>
+            <div class="oswin__body">
+              <article class="doc">
+                <div class="doc__head">
+                  <div><h2 class="doc__name">Experience</h2><p class="doc__role">operations · digital · teams</p></div>
+                  <p class="doc__contact">Delhi, India<br>full CV in resume.pdf</p>
+                </div>
+                <div class="doc__cols">
+                  <section class="doc__sec doc__sec--wide">
+                    <h3>work</h3>
+                    <div class="doc__item"><b>Digital Operations Associate — Jaala</b><em>digital operations</em><p>Day-to-day digital operations: content coordination, campaign support, and the small systems that keep a launch moving.</p></div>
+                    <div class="doc__item"><b>Digital Operations Associate — InAmigo Foundations</b><em>digital operations · nonprofit</em><p>Supported digital operations for a nonprofit — programme content, outreach, and coordination across teams.</p></div>
+                    <div class="doc__item"><b>Operations Team Member — Rocksports</b><em>operations · events</em><p>On-ground operations and event coordination, working directly with teams and participants.</p></div>
+                  </section>
+                  <section class="doc__sec">
+                    <h3>education</h3>
+                    <div class="doc__item"><b>B.Tech — ECE (VLSI)</b><em>Maharaja Agrasen Institute of Technology · 2025 — present</em><p>CPI 8.9.</p></div>
+                    <div class="doc__item"><b>Class 12 — PCM</b><em>Salwan Public School · 2024 — 2025</em><p>92%.</p></div>
+                  </section>
+                  <section class="doc__sec">
+                    <h3>certifications</h3>
+                    <ul class="doc__list"><li>AI/ML Program — IIT Delhi</li><li>Data Science — Harvard Online</li><li>SQL — IBM</li></ul>
+                  </section>
+                  <section class="doc__sec doc__sec--wide">
+                    <h3>what i bring</h3>
+                    <p>I like the operational layer where design, code, and people meet: planning a launch, keeping the details straight, and shipping the thing. The same instinct runs through the projects on this desktop — build the system, then make the interface feel effortless.</p>
+                    <div class="doc__acts"><button type="button" data-app="resume">open resume.pdf →</button><button type="button" data-app="projects">see projects →</button></div>
+                  </section>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="oswin" id="winAbout" data-win="about" role="dialog" aria-labelledby="winAboutTitle" hidden>
+            <header class="oswin__bar">
+              <span class="oswin__title" id="winAboutTitle">about.txt</span>
+              <span class="oswin__meta">readme</span>
+              <button class="oswin__x" type="button" data-close aria-label="Close about window">×</button>
+            </header>
+            <div class="oswin__body">
+              <article class="doc">
+                <div class="doc__head">
+                  <div><h2 class="doc__name">musa khan.</h2><p class="doc__role">designer · developer · student</p></div>
+                  <p class="doc__contact">Delhi, India<br><a href="mailto:musakhan.io2609@gmail.com">email ↗</a><br><a href="https://github.com/Musa2609" target="_blank" rel="noopener">github ↗</a> · <a href="https://www.linkedin.com/in/musakhan2609/" target="_blank" rel="noopener">linkedin ↗</a></p>
+                </div>
+                <div class="doc__cols">
+                  <section class="doc__sec doc__sec--wide">
+                    <h3>readme.txt</h3>
+                    <p>I’m Musa Khan — a graphic designer, developer, and student based in Delhi, India.</p>
+                    <p>My interest in design and technology comes from the same place: the urge to create things that look good, work well, and mean something. From designing visuals and experimenting with typography to building web apps and exploring AI/ML, I enjoy bringing ideas to life in different ways. I’m still figuring things out, learning as I go, and finding my own way of combining design and code into work that feels distinctly mine.</p>
+                  </section>
+                  <section class="doc__sec">
+                    <h3>currently</h3>
+                    <ul class="doc__list"><li>B.Tech ECE (VLSI), MAIT</li><li>Building full-stack + ML projects</li><li>Exploring quantum-classical models</li></ul>
+                  </section>
+                  <section class="doc__sec">
+                    <h3>find me</h3>
+                    <ul class="doc__list"><li><a href="https://github.com/Musa2609" target="_blank" rel="noopener">github.com/Musa2609 ↗</a></li><li><a href="https://www.linkedin.com/in/musakhan2609/" target="_blank" rel="noopener">linkedin ↗</a></li><li><a href="https://instagram.com/_musssssaa" target="_blank" rel="noopener">instagram ↗</a></li></ul>
+                    <div class="doc__acts"><button type="button" data-app="projects">open projects →</button></div>
+                  </section>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="oswin oswin--game" id="winGame" data-win="game" role="dialog" aria-labelledby="winGameTitle" hidden>
+            <header class="oswin__bar">
+              <span class="oswin__title" id="winGameTitle">musa-run.exe</span>
+              <span class="oswin__meta">endless build · v1.0</span>
+              <button class="oswin__x" type="button" data-close aria-label="Close game">×</button>
+            </header>
+            <div class="oswin__body">
+              <div class="game">
+                <div class="game__screen">
+                  <div class="game__hud" aria-hidden="true"><span>score <b id="gameScore">0000</b></span><span>best <b id="gameBest">0000</b></span></div>
+                  <canvas id="gameCanvas" width="800" height="360" tabindex="0" aria-label="Musa Run game. Press Space or Arrow Up, or tap, to jump over obstacles.">Your browser does not support the game canvas.</canvas>
+                </div>
+                <div class="game__bar">
+                  <button type="button" id="gameStart">start / restart</button>
+                  <span id="gameStatus" aria-live="polite">ready</span>
+                  <span class="game__keys">space · ↑ · tap to jump</span>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <div class="pc__loading" id="pcLoading"><i class="spin" aria-hidden="true"></i><span>booting workstation</span></div>
+    <p class="tech__hint" id="techHint"><span>select</span> an icon to explore · <span class="tech__hint-esc"><kbd>esc</kbd> to close</span><span class="tech__hint-touch">tap to open</span></p>
+  </div>
+
+  <div class="rail" id="rail">
+    <b id="railIdx">01</b><i id="railTot">/08</i>
+    <a class="rail__open" id="railOpen" href="assets/posters/01.jpg" target="_blank" rel="noopener" aria-label="Open poster 01 in a new tab">↗</a>
+  </div>
+</section>
+
+<!-- ============ 03 · ABOUT ============ -->
+<section class="sec sec--dark about" id="about">
+  <div class="stage">
+    <img src="assets/el/cd-a.png" alt="" class="el el--cd-a" aria-hidden="true" loading="lazy" decoding="async" />
+    <img src="assets/el/cd-b.png" alt="" class="el el--cd-b" aria-hidden="true" loading="lazy" decoding="async" />
+    <img src="assets/el/star-b.png" alt="" class="el el--spark-c" aria-hidden="true" loading="lazy" decoding="async" />
+    <h2 class="lay lay--abouth">About me</h2>
+    <div class="lay lay--bio">
+      <p>I’m Musa Khan — a graphic designer, developer, and student based in Delhi, India.</p>
+      <p>My interest in design and technology comes from the same place: the urge to create things that look good, work well, and mean something. From designing visuals and experimenting with typography to building web apps and exploring AI/ML, I enjoy bringing ideas to life in different ways. I’m still figuring things out, learning as I go, and finding my own way of combining design and code into work that feels distinctly mine.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 · CONTACT ============ -->
+<section class="sec sec--dark contact" id="contact">
+  <div class="stage">
+    <!-- cards cut-out: its white paper is knocked out by the section's invert + screen blend -->
+    <img src="assets/el/cards.png" alt="" class="el el--cards" aria-hidden="true" loading="lazy" decoding="async" />
+    <img src="assets/el/star-b.png" alt="" class="el el--star-c" aria-hidden="true" loading="lazy" decoding="async" />
+    <img src="assets/el/cd-b.png" alt="" class="el el--cd-c" aria-hidden="true" loading="lazy" decoding="async" />
+    <img src="assets/el/cd-a.png" alt="" class="el el--spark-d" aria-hidden="true" loading="lazy" decoding="async" />
+    <h2 class="lay lay--contact" aria-label="Contact me">contact</h2>
+    <p class="lay lay--me" aria-hidden="true">me.</p>
+    <div class="lay lay--links">
+      <a href="mailto:musakhan.io2609@gmail.com" aria-label="Email musakhan.io2609@gmail.com">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+      </a>
+      <a href="https://github.com/Musa2609" target="_blank" rel="noopener" aria-label="GitHub, Musa2609">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+      </a>
+      <a href="https://instagram.com/_musssssaa" target="_blank" rel="noopener" aria-label="Instagram @_musssssaa">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<audio id="bgAudio" loop playsinline></audio>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>window.THREE||document.write('<script src="assets/js/three.min.js"><\/script>')</script>
+<script src="assets/js/GLTFLoader.js"></script>
+<script src="assets/js/CopyShader.js"></script>
+<script src="assets/js/LuminosityHighPassShader.js"></script>
+<script src="assets/js/Pass.js"></script>
+<script src="assets/js/ShaderPass.js"></script>
+<script src="assets/js/EffectComposer.js"></script>
+<script src="assets/js/RenderPass.js"></script>
+<script src="assets/js/UnrealBloomPass.js"></script>
+<script src="assets/js/contours.js"></script>
+<script src="assets/js/track.js"></script>
+
+<script>
+/* Shared studio renderer: glossy lighting plus the restrained bloom used by
+   the reference machine. Everything degrades to the normal renderer if a
+   post-processing helper fails to load. */
+window.MUSA_RENDER = (function () {
+  function studioEnvironment(renderer) {
+    if (!window.THREE || !THREE.PMREMGenerator) return null;
+    try {
+      var c = document.createElement('canvas');
+      c.width = 1024; c.height = 512;
+      var x = c.getContext('2d');
+      x.fillStyle = '#030507'; x.fillRect(0, 0, c.width, c.height);
+      function band(left, width, color) {
+        var g = x.createLinearGradient(left, 0, left + width, 0);
+        g.addColorStop(0, 'rgba(0,0,0,0)');
+        g.addColorStop(.28, color);
+        g.addColorStop(.72, color);
+        g.addColorStop(1, 'rgba(0,0,0,0)');
+        x.fillStyle = g; x.fillRect(left, 0, width, c.height);
+      }
+      band(45, 160, 'rgba(210,235,255,.92)');
+      band(392, 92, 'rgba(255,255,255,.62)');
+      band(756, 205, 'rgba(255,182,218,.48)');
+      var horizon = x.createLinearGradient(0, 80, 0, 390);
+      horizon.addColorStop(0, 'rgba(0,0,0,0)');
+      horizon.addColorStop(.48, 'rgba(175,215,240,.22)');
+      horizon.addColorStop(.56, 'rgba(255,255,255,.28)');
+      horizon.addColorStop(1, 'rgba(0,0,0,0)');
+      x.fillStyle = horizon; x.fillRect(0, 60, c.width, 360);
+      var source = new THREE.CanvasTexture(c);
+      source.encoding = THREE.sRGBEncoding;
+      source.mapping = THREE.EquirectangularReflectionMapping;
+      var pmrem = new THREE.PMREMGenerator(renderer);
+      pmrem.compileEquirectangularShader();
+      var target = pmrem.fromEquirectangular(source);
+      source.dispose(); pmrem.dispose();
+      return target.texture;
+    } catch (e) { return null; }
+  }
+
+  function bloom(renderer, scene, camera, strength) {
+    if (!THREE.EffectComposer || !THREE.RenderPass || !THREE.UnrealBloomPass) return null;
+    try {
+      var composer = new THREE.EffectComposer(renderer);
+      var renderPass = new THREE.RenderPass(scene, camera);
+      renderPass.clearColor = new THREE.Color(0x000000);
+      renderPass.clearAlpha = 0;
+      composer.addPass(renderPass);
+      var pass = new THREE.UnrealBloomPass(new THREE.Vector2(1, 1), strength, .45, .58);
+      Object.keys(pass).forEach(function (key) {
+        var m = pass[key];
+        if (!m || !m.isMaterial || m.blending !== THREE.AdditiveBlending) return;
+        m.blending = THREE.CustomBlending;
+        m.blendEquation = THREE.AddEquation;
+        m.blendSrc = THREE.OneFactor;
+        m.blendDst = THREE.OneFactor;
+        m.blendEquationAlpha = THREE.AddEquation;
+        m.blendSrcAlpha = THREE.ZeroFactor;
+        m.blendDstAlpha = THREE.OneFactor;
+      });
+      composer.addPass(pass);
+      return { composer: composer, pass: pass };
+    } catch (e) { return null; }
+  }
+
+  return { studioEnvironment: studioEnvironment, bloom: bloom };
+})();
+</script>
+
+<script>
+/* ============================================================
+   MUSA KHAN — boot, controls, routing, scroll motion
+   ============================================================ */
+(function () {
+  'use strict';
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  [].forEach.call(document.querySelectorAll('video'), function (v) {
+    v.muted = true;
+    var go = function () {
+      if (v.__offscreen) return;
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+    };
+    go();
+    document.addEventListener('pointerdown', go, { once: true });
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) go(); });
+    /* don't decode a looping video while its section is off screen */
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        v.__offscreen = !es[0].isIntersecting;
+        if (v.__offscreen) v.pause(); else go();
+      }, { threshold: 0.01 }).observe(v);
+    }
+  });
+
+  var SK = window.MUSA_BOOT = {
+    ready: false,
+    _onReady: [],
+    onReady: function (fn) { this.ready ? fn() : this._onReady.push(fn); },
+    fireReady: function () {
+      if (this.ready) return;
+      this.ready = true;
+      this._onReady.splice(0).forEach(function (f) { f(); });
+    }
+  };
+
+  /* ---------------- boot ---------------- */
+  var boot = document.getElementById('boot');
+  var fillEl = document.getElementById('bootFill');
+  var pctEl = document.getElementById('bootPct');
+  var pct = 0, targetPct = 0, bootDone = false;
+
+  function setPct(v) {
+    pct = v;
+    if (fillEl) fillEl.style.right = (100 - v) + '%';
+    if (pctEl) pctEl.textContent = String(Math.round(v)).padStart(3, '0');
+  }
+  function crawl() {
+    targetPct = Math.min(96, targetPct + 6);
+    if (targetPct < 96) setTimeout(crawl, reduce ? 30 : 90);
+    else finishBoot();
+  }
+  function tickPct() {
+    if (bootDone) return;
+    setPct(pct + (targetPct - pct) * 0.14);
+    requestAnimationFrame(tickPct);
+  }
+  function finishBoot() {
+    var released = false;
+    function release() {
+      if (released) return;
+      released = true;
+      targetPct = 100; setPct(100);
+      setTimeout(function () {
+        bootDone = true;
+        if (boot) boot.classList.add('is-done');
+        document.body.classList.remove('is-booting');
+        document.body.classList.add('is-lit');
+      }, reduce ? 60 : 420);
+    }
+    SK.onReady(release);
+    setTimeout(release, 9000);
+  }
+  requestAnimationFrame(tickPct);
+  setTimeout(crawl, reduce ? 0 : 200);
+
+  /* ---------------- audio ---------------- */
+  var audio = document.getElementById('bgAudio');
+  var soundBtn = document.getElementById('soundToggle');
+  var soundTip = document.getElementById('soundTip');
+  var soundSub = document.getElementById('soundSub');
+  var fadeTimer = null;
+  var soundOn = false;
+  var VOL = 0.42;
+
+  /* three-track playlist; advances on 'ended' */
+  var PLAYLIST = [
+    { src: 'assets/audio/Madvillain - All Caps.mp3', name: 'All Caps' },
+    { src: 'assets/audio/Lil Uzi Vert - 20 Min.mp3', name: '20 Min' },
+    { src: 'assets/audio/slayr - Sloppy Joe (OFFICIAL MUSIC VIDEO).mp3', name: 'Sloppy Joe' }
+  ];
+  var trackIdx = 0;
+  function trackName() { return PLAYLIST[trackIdx].name; }
+  function loadTrack(i) {
+    trackIdx = (i + PLAYLIST.length) % PLAYLIST.length;
+    if (audio) { audio.src = PLAYLIST[trackIdx].src; try { audio.load(); } catch (e) {} }
+    updateTip();
+  }
+  loadTrack(0);
+
+  function fadeTo(target) {
+    if (!audio) return;
+    clearInterval(fadeTimer);
+    var step = (target - audio.volume) / 20;
+    fadeTimer = setInterval(function () {
+      var v = audio.volume + step;
+      if ((step > 0 && v >= target) || (step < 0 && v <= target) || step === 0) {
+        audio.volume = Math.max(0, Math.min(1, target));
+        clearInterval(fadeTimer);
+        if (target === 0) audio.pause();
+      } else {
+        audio.volume = Math.max(0, Math.min(1, v));
+      }
+    }, 40);
+  }
+
+  function updateTip() {
+    var txt = soundOn ? ('now playing: ' + trackName()) : 'music off';
+    if (soundTip) soundTip.textContent = txt;
+    if (soundSub) soundSub.textContent = soundOn ? trackName() : 'off';
+    if (soundBtn) soundBtn.setAttribute('aria-label', txt);
+  }
+  function reflectSound() {
+    if (soundBtn) soundBtn.setAttribute('aria-pressed', soundOn ? 'true' : 'false');
+    updateTip();
+  }
+
+  if (soundBtn) {
+    soundBtn.addEventListener('click', function () {
+      soundOn = !soundOn;
+      reflectSound();
+      try { sessionStorage.setItem('mk_sound', soundOn ? '1' : '0'); } catch (e) {}
+      if (!audio) return;
+      if (soundOn) {
+        audio.muted = false;
+        var p = audio.play();
+        if (p && p.then) {
+          p.then(function () { fadeTo(VOL); })
+           .catch(function () { soundOn = false; reflectSound(); fadeTo(0); });
+        } else {
+          fadeTo(VOL);
+        }
+      } else {
+        fadeTo(0);
+      }
+    });
+  }
+  /* restore the saved preference, but only start playback after a real
+     gesture — otherwise the button would claim music is on while the browser
+     silently blocks the audio */
+  var wantSound = false;
+  try { wantSound = sessionStorage.getItem('mk_sound') === '1'; } catch (e) {}
+  reflectSound();
+
+  function resumeSavedSound(e) {
+    if (!audio || !wantSound || soundOn) return;
+    /* clicking the sound button is its own gesture — let its handler own it */
+    if (e && e.target && e.target.closest && e.target.closest('#soundToggle')) return;
+    wantSound = false;
+    audio.muted = false;
+    audio.volume = 0;
+    var p = audio.play();
+    if (p && p.then) {
+      p.then(function () { soundOn = true; fadeTo(VOL); reflectSound(); })
+       .catch(function () { reflectSound(); });
+    } else {
+      soundOn = true;
+      fadeTo(VOL);
+      reflectSound();
+    }
+  }
+  function advanceTrack() {
+    loadTrack(trackIdx + 1);
+    if (soundOn && audio) {
+      audio.muted = false;
+      audio.volume = 0;
+      var p = audio.play();
+      if (p && p.then) { p.then(function () { fadeTo(VOL); }).catch(function () {}); }
+      else { fadeTo(VOL); }
+    }
+  }
+  if (audio) audio.addEventListener('ended', advanceTrack);
+
+  window.addEventListener('pointerdown', resumeSavedSound);
+  window.addEventListener('keydown', resumeSavedSound);
+
+  /* ---------------- invert ---------------- */
+  var invBtn = document.getElementById('invertToggle');
+  var invertSub = document.getElementById('invertSub');
+  function setInvert(on) {
+    document.body.classList.toggle('is-invert', on);
+    if (invBtn) invBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    if (invertSub) invertSub.textContent = on ? 'on' : 'off';
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', on ? '#ffffff' : '#000000');
+    if (typeof onScroll === 'function') onScroll();
+    try { localStorage.setItem('mk_invert', on ? '1' : '0'); } catch (e) {}
+  }
+  if (invBtn) invBtn.addEventListener('click', function () {
+    setInvert(!document.body.classList.contains('is-invert'));
+  });
+  try { if (localStorage.getItem('mk_invert') === '1') setInvert(true); } catch (e) {}
+
+  /* ---------------- portfolio routing ---------------- */
+  var ROUTES = {
+    design: {
+      title: 'Musa Khan — Design Portfolio',
+      resume: 'assets/Musa_Khan_Resume_Graphic_Designing.pdf',
+      resumeLabel: 'Resume, graphic design (PDF, opens in a new tab)',
+      switchLabel: 'tech portfolio ↗',
+      switchHref: '#tech'
+    },
+    tech: {
+      title: 'Musa Khan — Tech Portfolio',
+      resume: 'assets/Musa_Khan_Resume.pdf',
+      resumeLabel: 'Resume, software engineering (PDF, opens in a new tab)',
+      switchLabel: 'design portfolio ↗',
+      switchHref: '#design'
+    }
+  };
+  var designPanel = document.getElementById('designWork');
+  var techPanel = document.getElementById('techWork');
+  var rail = document.getElementById('rail');
+  var tvui = document.getElementById('tvui');
+  var machine = document.getElementById('work');
+  var switchBtn = document.getElementById('switchPortfolio');
+  var resumeBtn = document.getElementById('resumeBtn');
+  var currentRoute = 'design';
+
+  function routeFromHash() {
+    return location.hash === '#tech' ? 'tech' : 'design';
+  }
+
+  function setRoute(scrollToWork) {
+    var r = routeFromHash();
+    currentRoute = r;
+    var cfg = ROUTES[r];
+    document.body.setAttribute('data-portfolio', r);
+    if (designPanel) designPanel.hidden = r !== 'design';
+    if (techPanel) techPanel.hidden = r !== 'tech';
+    if (rail) rail.hidden = r !== 'design';
+    if (tvui) tvui.hidden = r !== 'design';
+    if (machine) machine.classList.toggle('is-tech', r === 'tech');
+    if (techPanel && r === 'tech') techPanel.classList.add('is-shown');
+    if (switchBtn) { switchBtn.textContent = cfg.switchLabel; switchBtn.setAttribute('href', cfg.switchHref); }
+    if (resumeBtn) { resumeBtn.setAttribute('href', cfg.resume); resumeBtn.setAttribute('aria-label', cfg.resumeLabel); }
+    document.title = cfg.title;
+    if (window.MUSA_TV) window.MUSA_TV.setActive(r === 'design');
+    if (window.MUSA_PC) window.MUSA_PC.setActive(r === 'tech');
+    requestAnimationFrame(function () {
+      if (window.MUSA_TV) window.MUSA_TV.resize();
+      if (window.MUSA_PC) window.MUSA_PC.resize();
+      if (scrollToWork) {
+        var w = document.getElementById('work');
+        if (w) w.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  }
+
+  if (switchBtn) switchBtn.addEventListener('click', function () {
+    /* let the hashchange handler run, then land on the work section so the
+       portfolio that actually changed is the one you see */
+    setTimeout(function () { setRoute(true); }, 0);
+  });
+  window.addEventListener('hashchange', function () { setRoute(false); });
+  setRoute(false);
+
+  /* ---------------- scroll engine ---------------- */
+  var backdrop = document.querySelector('.backdrop');
+  var movers = [].slice.call(document.querySelectorAll('.el, .lay'));
+
+  var DEPTH = {
+    'el--star-a': 0.16, 'el--star-b': -0.13, 'el--vinyl': 0.07,
+    'el--cd-a': 0.15, 'el--cd-b': -0.12, 'el--cards': 0.08,
+    'el--star-c': -0.1, 'el--cd-c': 0.11, 'el--tech': 0.06,
+    'el--spark-a': 0.09, 'el--spark-b': -0.08, 'el--spark-c': 0.1, 'el--spark-d': -0.07,
+    'lay--musa': -0.05, 'lay--khan': 0.05,
+    'lay--abouth': -0.04, 'lay--bio': 0.035,
+    'lay--contact': -0.05, 'lay--me': 0.05, 'lay--links': 0.03
+  };
+  movers.forEach(function (m) {
+    var d = 0;
+    for (var k in DEPTH) if (m.classList.contains(k)) d = DEPTH[k];
+    m.__d = d;
+  });
+
+  var ticking = false;
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(frame); }
+  }
+
+  function frame() {
+    ticking = false;
+    var vh = window.innerHeight;
+
+    if (backdrop) {
+      var inv = document.body.classList.contains('is-invert');
+      backdrop.style.backgroundColor = inv ? '#ffffff' : '#000000';
+    }
+
+    for (var j = 0; j < movers.length; j++) {
+      var m = movers[j];
+      if (!m.__d) continue;
+      var r = m.parentNode.getBoundingClientRect();
+      if (r.bottom < -vh || r.top > vh * 2) continue;
+      var p = (r.top + r.height / 2 - vh / 2) / vh;
+      m.style.setProperty('--ty', (p * m.__d * vh).toFixed(1) + 'px');
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------------- reveals ---------------- */
+  if ('IntersectionObserver' in window && !reduce) {
+    var lays = [].slice.call(document.querySelectorAll('.lay, .el, .projects'));
+    lays.forEach(function (n) { n.classList.add('rev'); });
+    var ro = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('is-shown'); ro.unobserve(e.target); }
+      });
+    }, { threshold: 0, rootMargin: '0px 0px -6% 0px' });
+    lays.forEach(function (n) { ro.observe(n); });
+
+    var showIfNear = function () {
+      var vh = window.innerHeight;
+      for (var z = 0; z < lays.length; z++) {
+        var el = lays[z];
+        if (el.classList.contains('is-shown')) continue;
+        var r = el.getBoundingClientRect();
+        if (r.top < vh && r.bottom > 0) { el.classList.add('is-shown'); ro.unobserve(el); }
+      }
+    };
+    var guard = setInterval(showIfNear, 900);
+    showIfNear();
+    window.addEventListener('scroll', showIfNear, { passive: true });
+    window.addEventListener('resize', showIfNear, { passive: true });
+    setTimeout(function () { clearInterval(guard); }, 9000);
+  } else {
+    document.querySelectorAll('.rev').forEach(function (n) { n.classList.add('is-shown'); });
+    document.querySelectorAll('[data-rise]').forEach(function (n) { n.removeAttribute('data-rise'); });
+  }
+
+  /* ---------------- in-page nav ---------------- */
+  document.querySelectorAll('[data-nav]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var id = a.getAttribute('href');
+      if (!id || id.charAt(0) !== '#') return;
+      var t = document.querySelector(id);
+      if (!t) return;
+      e.preventDefault();
+      t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    });
+  });
+
+  /* ---------------- mobile menu ---------------- */
+  var navToggle = document.getElementById('navToggle');
+  var navPanel = document.getElementById('ctl');
+  var menuQuery = window.matchMedia('(max-width:820px), (orientation:portrait) and (max-width:1100px)');
+  var menuOpen = false;
+  var menuReturnFocus = null;
+
+  function setMenu(open) {
+    if (!menuQuery.matches) open = false;
+    if (open === menuOpen) return;
+    menuOpen = open;
+    document.body.classList.toggle('is-menu', open);
+    if (navToggle) {
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      var label = navToggle.querySelector('.mnav__t');
+      if (label) label.textContent = open ? 'close' : 'menu';
+    }
+    if (open) {
+      menuReturnFocus = document.activeElement;
+      var first = navPanel && navPanel.querySelector('.ctl__nav a');
+      if (first) setTimeout(function () {
+        try { first.focus({ preventScroll: true }); } catch (e) { first.focus(); }
+      }, 40);
+    } else if (menuReturnFocus && menuReturnFocus.focus) {
+      try { menuReturnFocus.focus({ preventScroll: true }); } catch (e) {}
+      menuReturnFocus = null;
+    }
+  }
+
+  if (navToggle) navToggle.addEventListener('click', function () { setMenu(!menuOpen); });
+  if (navPanel) {
+    /* close before the smooth-scroll handler runs; a locked body can swallow
+       the scroll (capture phase, so this always wins) */
+    navPanel.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest && e.target.closest('a');
+      if (a) setMenu(false);
+    }, true);
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menuOpen) setMenu(false);
+  });
+  var onMenuQuery = function (e) { if (!e.matches) setMenu(false); };
+  if (menuQuery.addEventListener) menuQuery.addEventListener('change', onMenuQuery);
+  else if (menuQuery.addListener) menuQuery.addListener(onMenuQuery);
+  window.addEventListener('resize', function () {
+    if (menuOpen && !menuQuery.matches) setMenu(false);
+  }, { passive: true });
+
+  window.__MUSA_REDUCE = reduce;
+  window.__MUSA_ROUTE = function () { return currentRoute; };
+})();
+</script>
+
+<script>
+/* ============================================================
+   THE TELEVISION — a real-time CRT showing Musa's posters.
+   three.js r128 UMD (cdnjs, pinned) + GLTFLoader (local, same build)
+   ============================================================ */
+(function () {
+  'use strict';
+
+  var THREE = window.THREE;
+  if (!THREE) { if (window.MUSA_BOOT) window.MUSA_BOOT.fireReady(); return; }
+
+  var canvas = document.getElementById('tvCanvas');
+  var stage = document.querySelector('.machine__stage');
+  var section = document.getElementById('work');
+  var loadingEl = document.getElementById('tvLoading');
+  if (!canvas || !stage || !section) { if (window.MUSA_BOOT) window.MUSA_BOOT.fireReady(); return; }
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var POSTERS = [
+    'assets/posters/01.jpg',
+    'assets/posters/02.jpg',
+    'assets/posters/03.jpg',
+    'assets/posters/04.jpg',
+    'assets/posters/05.jpg',
+    'assets/posters/06.jpg',
+    'assets/posters/07.jpg',
+    'assets/posters/08.jpg'
+  ];
+
+  var railIdx = document.getElementById('railIdx');
+  var railTot = document.getElementById('railTot');
+  var railOpen = document.getElementById('railOpen');
+  var railEl = document.getElementById('rail');
+  var tvIdx = document.getElementById('tvIdx');
+  var tvTot = document.getElementById('tvTot');
+  var tvCount = document.getElementById('tvcount');
+  var prevBtn = document.getElementById('prevPoster');
+  var nextBtn = document.getElementById('nextPoster');
+  var tvuiRef = document.getElementById('tvui');
+
+  /* ------------------------- renderer ------------------------- */
+  var renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+  } catch (err) {
+    /* no WebGL: fall back to a still poster rather than an empty black box */
+    console.warn('[tv] WebGL unavailable', err);
+    var fallbackEl = document.getElementById('tvFallback');
+    if (fallbackEl) fallbackEl.hidden = false;
+    canvas.hidden = true;
+    if (tvuiRef) tvuiRef.hidden = true;
+    if (loadingEl) loadingEl.classList.add('is-off');
+    if (window.MUSA_BOOT) window.MUSA_BOOT.fireReady();
+    return;
+  }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setClearColor(0x000000, 0);
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.0;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+  var scene = new THREE.Scene();
+  var camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
+  camera.position.set(0, 0, 5);
+  camera.lookAt(0, 0, 0);
+
+  var root = new THREE.Group();
+  scene.add(root);
+
+  var studioEnv = window.MUSA_RENDER && window.MUSA_RENDER.studioEnvironment(renderer);
+  if (studioEnv) scene.environment = studioEnv;
+
+  /* soft studio light — the set stays black, the chrome catches the edges */
+  scene.add(new THREE.HemisphereLight(0x29333d, 0x000000, 0.58));
+
+  var key = new THREE.DirectionalLight(0xffffff, 1.08);
+  key.position.set(-4, 5, 6);
+  key.castShadow = true;
+  key.shadow.mapSize.set(1024, 1024);
+  key.shadow.camera.left = key.shadow.camera.bottom = -3.5;
+  key.shadow.camera.right = key.shadow.camera.top = 3.5;
+  key.shadow.camera.near = .1;
+  key.shadow.camera.far = 16;
+  key.shadow.bias = -.0007;
+  scene.add(key);
+
+  var rimIce = new THREE.DirectionalLight(0xd8e9f4, 0.82);
+  rimIce.position.set(5, 2.5, -4);
+  scene.add(rimIce);
+
+  var rimWhite = new THREE.DirectionalLight(0xffffff, 0.62);
+  rimWhite.position.set(-6, -1, 3);
+  scene.add(rimWhite);
+
+  var rimHot = new THREE.DirectionalLight(0xf3dce5, 0.12);
+  rimHot.position.set(-7, -4, -5);
+  scene.add(rimHot);
+
+  var spill = new THREE.PointLight(0xffffff, 0, 6, 2);
+  var spillLeft = new THREE.PointLight(0xffffff, 0, 5, 2);
+  var spillRight = new THREE.PointLight(0xffffff, 0, 5, 2);
+  scene.add(spill, spillLeft, spillRight);
+
+  var bloomFx = null;
+
+  /* ------------------------- screen canvas ------------------------- */
+  var SW = 1024, SH = 768;
+  var sc = document.createElement('canvas');
+  sc.width = SW; sc.height = SH;
+  var sctx = sc.getContext('2d');
+  sctx.fillStyle = '#04070b';
+  sctx.fillRect(0, 0, SW, SH);
+
+  var screenTex = new THREE.CanvasTexture(sc);
+  screenTex.flipY = false; // Native glass UVs use glTF's top-left origin.
+  screenTex.encoding = THREE.sRGBEncoding;
+  screenTex.minFilter = THREE.LinearFilter;
+  screenTex.magFilter = THREE.LinearFilter;
+  screenTex.generateMipmaps = false;
+
+  var images = [];
+  var loaded = 0, current = 0, modelReady = false, imgsReady = false, revealed = false;
+
+  for (var i = 0; i < POSTERS.length; i++) {
+    (function (idx) {
+      var im = new Image();
+      im.onload = function () {
+        loaded++;
+        if (idx === 0) imgsReady = true;
+        if (idx === current || idxsDone()) drawCurrent(true);
+        maybeReady();
+      };
+      im.onerror = function () {
+        loaded++;
+        if (idx === 0) imgsReady = true;
+        /* the poster remains missing, so the screen shows an honest message */
+        if (idx === current) drawCurrent(true);
+        maybeReady();
+      };
+      im.src = POSTERS[idx];
+      images[idx] = im;
+    })(i);
+  }
+  function idxsDone() { return loaded >= POSTERS.length; }
+
+  function posterReady(img) { return img && img.complete && img.naturalWidth > 0; }
+
+  function drawPoster(img) {
+    sctx.setTransform(1, 0, 0, 1, 0, 0);
+    sctx.globalAlpha = 1;
+    sctx.fillStyle = '#04070b';
+    sctx.fillRect(0, 0, SW, SH);
+    sctx.filter = 'none';
+
+    if (posterReady(img)) {
+      var ar = img.naturalWidth / img.naturalHeight;
+      var sar = SW / SH;
+
+      /* A single undistorted broadcast image; allow for the bezel's overscan. */
+      var pad = 0.94, fw, fh;
+      if (ar > sar) { fw = SW * pad; fh = fw / ar; } else { fh = SH * pad; fw = fh * ar; }
+      var fx = (SW - fw) / 2, fy = (SH - fh) / 2;
+      sctx.drawImage(img, fx, fy, fw, fh);
+    } else {
+      sctx.fillStyle = 'rgba(235,242,250,.6)';
+      sctx.font = "28px 'VCR', ui-monospace, monospace";
+      sctx.textAlign = 'center';
+      sctx.fillText('POSTER UNAVAILABLE', SW / 2, SH / 2);
+      sctx.textAlign = 'start';
+    }
+
+    /* scanlines + corner falloff */
+    sctx.fillStyle = 'rgba(0,0,0,.16)';
+    for (var y = 0; y < SH; y += 3) sctx.fillRect(0, y, SW, 1);
+    var g = sctx.createRadialGradient(SW / 2, SH / 2, SH * 0.18, SW / 2, SH / 2, SW * 0.68);
+    g.addColorStop(0, 'rgba(0,0,0,0)');
+    g.addColorStop(1, 'rgba(0,0,0,.5)');
+    sctx.fillStyle = g;
+    sctx.fillRect(0, 0, SW, SH);
+
+    screenTex.needsUpdate = true;
+
+    /* screen spill colour */
+    try {
+      var av = document.createElement('canvas');
+      av.width = 6; av.height = 6;
+      var actx = av.getContext('2d', { willReadFrequently: true });
+      actx.drawImage(sc, 0, 0, 6, 6);
+      var d = actx.getImageData(0, 0, 6, 6).data;
+      var r = 0, gg = 0, b = 0;
+      for (var z = 0; z < d.length; z += 4) { r += d[z]; gg += d[z + 1]; b += d[z + 2]; }
+      var n = d.length / 4;
+       spill.color.setRGB((r / n) / 255, (gg / n) / 255, (b / n) / 255);
+       spillLeft.color.copy(spill.color);
+       spillRight.color.copy(spill.color);
+       spill.intensity = .62;
+       spillLeft.intensity = .32;
+       spillRight.intensity = .32;
+    } catch (e) {}
+  }
+
+  function drawCurrent(instant) {
+    current = ((current % POSTERS.length) + POSTERS.length) % POSTERS.length;
+    var img = images[current];
+    drawPoster(img);
+
+    if (railIdx) railIdx.textContent = String(current + 1).padStart(2, '0');
+    if (railTot) railTot.textContent = '/' + String(POSTERS.length).padStart(2, '0');
+    if (tvIdx) tvIdx.textContent = String(current + 1).padStart(2, '0');
+    if (tvTot) tvTot.textContent = String(POSTERS.length).padStart(2, '0');
+    if (railOpen) {
+      railOpen.href = POSTERS[current];
+      railOpen.setAttribute('aria-label', 'Open poster ' + String(current + 1).padStart(2, '0') + ' in a new tab');
+    }
+
+    if (!instant && !reduce) {
+      if (railEl) {
+        railEl.classList.remove('is-swap');
+        void railEl.offsetWidth;
+        railEl.classList.add('is-swap');
+      }
+      if (tvCount) {
+        tvCount.classList.remove('is-swap');
+        void tvCount.offsetWidth;
+        tvCount.classList.add('is-swap');
+      }
+      flick();
+    }
+  }
+
+  /* ------------------------- flicker ------------------------- */
+  var flickTimers = [];
+  function clearFlicks() {
+    for (var i = 0; i < flickTimers.length; i++) clearTimeout(flickTimers[i]);
+    flickTimers = [];
+  }
+  function flick() {
+    if (!screenMesh || reduce) return;
+    clearFlicks();
+    screenMesh.material.emissiveIntensity = .15;
+    flickTimers.push(setTimeout(function () { screenMesh.material.emissiveIntensity = 1; }, 100));
+  }
+
+  /* ------------------------- model ------------------------- */
+  var screenMesh = null;
+  var frontZ = 0.85;
+  var screenW = 1.54, screenY = .26; // light positions only
+
+  new THREE.GLTFLoader().load(
+    'assets/models/television-crt.glb',
+    function (gltf) {
+      var src = gltf.scene;
+      src.traverse(function (o) {
+        if (!o.isMesh) return;
+        o.frustumCulled = false;
+        o.castShadow = true;
+        o.receiveShadow = true;
+        if (o.material && o.material.name === 'CRT_Phosphor') {
+          screenMesh = o;
+          o.material = new THREE.MeshPhysicalMaterial({
+            color: 0x030303, emissive: 0xffffff, emissiveMap: screenTex,
+            roughness: .50, metalness: 0, reflectivity: .13, envMapIntensity: .14, toneMapped: false
+          });
+          return;
+        }
+        if (o.material) {
+          o.material = o.material.clone();
+          o.material.envMapIntensity = 1.2;
+          if (o.material.metalness !== undefined) {
+            o.material.metalness = Math.min(1, o.material.metalness * .94 + .08);
+            o.material.roughness = Math.max(.28, o.material.roughness * .68);
+          }
+          o.material.needsUpdate = true;
+        }
+      });
+      root.add(src);
+      src.updateMatrixWorld(true);
+
+      var box = new THREE.Box3().setFromObject(src);
+      var size = box.getSize(new THREE.Vector3());
+      src.scale.setScalar(2 / (size.y || 1));
+      src.updateMatrixWorld(true);
+
+      box = new THREE.Box3().setFromObject(src);
+      src.position.sub(box.getCenter(new THREE.Vector3()));
+      src.updateMatrixWorld(true);
+
+      box = new THREE.Box3().setFromObject(src);
+      frontZ = box.max.z;
+
+      /* A transparent receiving floor gives the set a real contact shadow
+         without putting a rectangular 3D background over the editorial art. */
+      var floor = new THREE.Mesh(
+        new THREE.PlaneGeometry(7, 7),
+        new THREE.ShadowMaterial({ color: 0x000000, opacity: .48, transparent: true, depthWrite: false })
+      );
+      floor.rotation.x = -Math.PI / 2;
+      floor.position.y = box.min.y - .012;
+      floor.position.z = .12;
+      floor.receiveShadow = true;
+      scene.add(floor);
+
+      spill.position.set(0, screenY, frontZ + 0.72);
+      spill.distance = 5;
+      spill.intensity = .62;
+      spillLeft.position.set(-screenW * .48, screenY - .08, frontZ + .68);
+      spillRight.position.set(screenW * .48, screenY - .08, frontZ + .68);
+      spillLeft.intensity = spillRight.intensity = .32;
+
+      modelReady = true;
+      maybeReady();
+      if (loadingEl) loadingEl.classList.add('is-off');
+    },
+    undefined,
+    function (err) {
+      console.error('[tv] model failed', err);
+      if (loadingEl) loadingEl.textContent = 'TV OFFLINE — could not load the set';
+      if (window.MUSA_BOOT) window.MUSA_BOOT.fireReady();
+    }
+  );
+
+  function maybeReady() {
+    if (revealed) return;
+    if (modelReady && (imgsReady || loaded > 0)) {
+      revealed = true;
+      drawCurrent(true);
+      if (window.MUSA_BOOT) window.MUSA_BOOT.fireReady();
+    }
+  }
+
+  /* ------------------------- controls ------------------------- */
+  function select(i) {
+    current = ((i % POSTERS.length) + POSTERS.length) % POSTERS.length;
+    drawCurrent(false);
+  }
+  if (nextBtn) nextBtn.addEventListener('click', function () { select(current + 1); });
+  if (prevBtn) prevBtn.addEventListener('click', function () { select(current - 1); });
+
+  /* ------------------------- size / fit ------------------------- */
+  var active = true;
+  var inView = true;
+
+  function resize() {
+    var w = stage.clientWidth, h = stage.clientHeight;
+    if (!w || !h) return;
+    /* cap the render buffer harder on phones — the CRT is already dense and
+       a 3x buffer is the single most expensive thing on a small screen */
+    var dpr = Math.min(window.devicePixelRatio || 1, w < 720 ? 1.6 : 2);
+    renderer.setPixelRatio(dpr);
+    renderer.setSize(w, h, false);
+    if (bloomFx) {
+      bloomFx.composer.setPixelRatio(dpr);
+      bloomFx.composer.setSize(w, h);
+    }
+    camera.aspect = w / h;
+    camera.fov = w < 720 ? 38 : 30;
+    camera.updateProjectionMatrix();
+
+    var fill = w < 720 ? 0.9 : 0.74;
+    var sizeX = 1.94, sizeY = 2.0, sizeZ = 1.7;
+    var vFov = THREE.MathUtils.degToRad(camera.fov);
+    var distH = (sizeY / 2) / Math.tan(vFov / 2);
+    var distW = (sizeX / 2) / (Math.tan(vFov / 2) * camera.aspect);
+    camera.position.set(0, 0, Math.max(distH, distW) / fill + sizeZ * 0.45);
+    camera.lookAt(0, 0.02, 0);
+    camera.updateProjectionMatrix();
+  }
+  window.addEventListener('resize', resize, { passive: true });
+  if (window.ResizeObserver) new ResizeObserver(resize).observe(stage);
+  resize();
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      inView = es[0].isIntersecting;
+    }, { threshold: 0.01 }).observe(section);
+  }
+
+  window.MUSA_TV = {
+    setActive: function (on) { active = !!on; if (on) resize(); },
+    resize: resize,
+    next: function () { select(current + 1); },
+    prev: function () { select(current - 1); }
+  };
+
+  /* ------------------------- drag + idle ------------------------- */
+  var dragging = false, dragged = false, lastX = 0, lastY = 0;
+  var TV_BASE_YAW = -0.15, TV_BASE_PITCH = 0.03;
+  var yaw = TV_BASE_YAW, pitch = TV_BASE_PITCH, vYaw = 0, vPitch = 0;
+
+  canvas.addEventListener('pointerdown', function (e) {
+    dragging = true; dragged = false;
+    lastX = e.clientX; lastY = e.clientY;
+    canvas.style.cursor = 'grabbing';
+    if (canvas.setPointerCapture) canvas.setPointerCapture(e.pointerId);
+  });
+
+  canvas.addEventListener('pointermove', function (e) {
+    if (!dragging) return;
+    var dx = e.clientX - lastX, dy = e.clientY - lastY;
+    lastX = e.clientX; lastY = e.clientY;
+    if (Math.abs(dx) + Math.abs(dy) > 2) dragged = true;
+    yaw += dx * 0.0028;
+    pitch += dy * 0.0020;
+    pitch = Math.max(-0.32, Math.min(0.32, pitch));
+    vYaw = dx * 0.0008;
+    vPitch = dy * 0.0005;
+  });
+
+  function endDrag() {
+    dragging = false;
+    canvas.style.cursor = 'grab';
+  }
+  canvas.addEventListener('pointerup', endDrag);
+  canvas.addEventListener('pointercancel', endDrag);
+  canvas.addEventListener('pointerleave', function () { if (dragging) endDrag(); });
+  canvas.style.cursor = 'grab';
+
+  /* arrows work while the machine is on screen */
+  window.addEventListener('keydown', function (e) {
+    if (!inView || !active || window.__MUSA_ROUTE && window.__MUSA_ROUTE() !== 'design') return;
+    if (e.key === 'ArrowLeft') { select(current - 1); e.preventDefault(); }
+    else if (e.key === 'ArrowRight') { select(current + 1); e.preventDefault(); }
+  });
+
+  /* ------------------------- loop ------------------------- */
+  var clock = new THREE.Clock();
+
+  function tick() {
+    requestAnimationFrame(tick);
+    var dt = Math.min(0.05, clock.getDelta());
+    var t = clock.elapsedTime;
+
+    /* skip the render when the machine is hidden, off screen or the tab is in
+       the background; the clock is clamped, so it resumes without a jump */
+    if (!active || !inView || document.hidden) return;
+
+    if (!dragging) {
+      yaw += vYaw;
+      pitch += vPitch;
+      vYaw *= 0.94;
+      vPitch *= 0.94;
+      pitch = Math.max(-0.32, Math.min(0.32, pitch));
+
+      /* slow idle rotation — the set breathes instead of sitting dead still */
+      var idleY = TV_BASE_YAW + Math.sin(t * 0.27) * 0.055;
+      var idleX = TV_BASE_PITCH + Math.sin(t * 0.19 + 0.7) * 0.018;
+      yaw += (idleY - yaw) * Math.min(1, dt * 0.55);
+      pitch += (idleX - pitch) * Math.min(1, dt * 0.55);
+    }
+
+    root.rotation.y = yaw;
+    root.rotation.x = pitch;
+    root.position.y = Math.sin(t * 0.6) * 0.012;
+
+    spill.intensity += (.62 - spill.intensity) * 0.06;
+    spillLeft.intensity = .3 + Math.sin(t * .72) * .025;
+    spillRight.intensity = .3 + Math.sin(t * .72 + 1.8) * .025;
+    rimHot.intensity = .11 + Math.sin(t * .31) * .01;
+
+    if (bloomFx) bloomFx.composer.render();
+    else renderer.render(scene, camera);
+  }
+  tick();
+})();
+</script>
+
+<script>
+/* ============================================================
+   MUSA.OS — the tech portfolio workstation
+   A Dell P2314H render with a live HTML desktop pinned to its
+   display. Three.js supplies the object; the UI stays real DOM
+   so it is selectable, accessible and usable on touch.
+   ============================================================ */
+(function () {
+  'use strict';
+
+  var tech = document.getElementById('techWork');
+  var sceneEl = document.getElementById('techScene');
+  var canvas = document.getElementById('pcCanvas');
+  var screenEl = document.getElementById('pcScreen');
+  var fallback = document.getElementById('pcFallback');
+  var loadingEl = document.getElementById('pcLoading');
+  var os = document.getElementById('os');
+  var osBoot = document.getElementById('osBoot');
+  var osPath = document.getElementById('osPath');
+  var osMsg = document.getElementById('osMsg');
+  var osClock = document.getElementById('osClock');
+  var osShade = document.getElementById('osShade');
+  var techHint = document.getElementById('techHint');
+  var projList = document.getElementById('projList');
+  var projListWrap = document.getElementById('projListWrap');
+  var projDetailWrap = document.getElementById('projDetailWrap');
+  var projBack = document.getElementById('projBack');
+  var projCount = document.getElementById('projCount');
+  var winProjects = document.getElementById('winProjects');
+  var winGame = document.getElementById('winGame');
+  var gameCanvas = document.getElementById('gameCanvas');
+  var gameStart = document.getElementById('gameStart');
+  var gameScore = document.getElementById('gameScore');
+  var gameBest = document.getElementById('gameBest');
+  var gameStatus = document.getElementById('gameStatus');
+  var winTitles = {
+    winProjects: document.getElementById('winProjectsTitle'),
+    winResume: document.getElementById('winResumeTitle'),
+    winExperience: document.getElementById('winExperienceTitle'),
+    winAbout: document.getElementById('winAboutTitle'),
+    winGame: document.getElementById('winGameTitle')
+  };
+  if (!tech || !sceneEl || !canvas || !screenEl || !os) return;
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ------------------------- project index ------------------------- */
+  var PROJECTS = [
+    {
+      id: 'itantra',
+      name: 'iTantra',
+      sub: 'Multilingual TTS/STT neural transceiver — voice over a channel with almost no bandwidth.',
+      tags: ['python', 'encodec', 'ggwave'],
+      year: '2026',
+      image: 'assets/projects/itantra.jpg',
+      repo: 'https://github.com/Musa2609/iTantra-',
+      why: 'I wanted to find out whether a voice could survive a channel with almost no bandwidth — not by compressing it harder, but by turning it into something a speaker can carry.',
+      problem: 'Text and voice still assume a network. In low-connectivity or offline environments there is no clean way to move a message between devices, and the usual answer is to wait for a better connection.',
+      solution: 'iTantra turns speech into a neural audio code with Meta EnCodec, packetizes the result, and sends it as an acoustic signal through ggwave. CRC32 checks and retry-based recovery keep the stream honest; the receiver reconstructs the audio on the other side. It is a working prototype for a channel that needs no network at all.',
+      stack: ['Python', 'Flask', 'PyTorch', 'Meta EnCodec', 'ggwave', 'NumPy']
+    },
+    {
+      id: 'qure',
+      name: 'Qure',
+      sub: 'Hybrid quantum-classical disease detection with a visible benchmark, not a black box.',
+      tags: ['quantum', 'fastapi', 'react'],
+      year: '2026',
+      image: 'assets/projects/qure.jpg',
+      repo: 'https://github.com/Musa2609/Qure',
+      why: 'Quantum ML is usually shown on toy data. I wanted to see what it looks like when it has to sit next to a real clinical triage flow.',
+      problem: 'Early risk screening needs models that are reproducible and honest about uncertainty, especially on small tabular medical datasets where a single split can tell the wrong story.',
+      solution: 'Qure pairs classical baselines with a PennyLane VQC. PCA and angle encoding fit the data into a small qubit register, while a FastAPI service serves both ML and QML predictions to a React interface. A benchmark view keeps the comparison visible instead of hiding it behind one number.',
+      stack: ['Python', 'scikit-learn', 'PyTorch', 'PennyLane', 'FastAPI', 'React', 'Vite']
+    },
+    {
+      id: 'calcount',
+      name: 'CalCount',
+      sub: 'A calorie tracker that gets out of the way — local-first, with AI food-photo logging.',
+      tags: ['expo', 'supabase', 'ai'],
+      year: '2026',
+      image: 'assets/projects/calcount.jpg',
+      repo: 'https://github.com/Musa2609/CalCount-',
+      why: 'Most calorie apps fail at the same place: logging. I wanted the first entry to take seconds, not minutes.',
+      problem: 'Manual food logging is tedious, and cloud-only accounts add friction for people who just want to try the app. The result is usually a beautiful dashboard with three days of data.',
+      solution: 'CalCount is an Expo app with a local-first mode, a fast onboarding flow, and AI-assisted food-photo analysis. Supabase is optional, so the app works before an account exists and syncs when one does. The interface stays out of the way of the one thing that matters: logging the meal.',
+      stack: ['React Native', 'Expo', 'TypeScript', 'Supabase', 'Expo Camera', 'AI vision']
+    },
+    {
+      id: 'risk-engine',
+      name: 'Escalation Risk Engine',
+      sub: 'Real-time crowd motion and behavioural intelligence that detects escalation before it happens.',
+      tags: ['yolov8', 'deepsort', 'fastapi'],
+      year: '2026',
+      image: 'assets/projects/escalation-risk-engine.jpg',
+      repo: 'https://github.com/Musa2609/Risk-Engine',
+      why: 'I wanted surveillance software to identify the build-up to an incident, not merely preserve footage after it has already happened.',
+      problem: 'Crowd monitoring teams face too many simultaneous video feeds, while ordinary motion alerts provide little context. Density, directional disorder, and sudden acceleration can signal escalation early, but those clues are difficult to judge consistently by eye.',
+      solution: 'The engine tracks people with YOLOv8 and DeepSORT, converts motion variance, directional entropy, and acceleration spikes into an explainable risk score, and streams alerts to a React dashboard through FastAPI and WebSockets. MongoDB event logs preserve the evidence behind every escalation for later reports and audits.',
+      stack: ['YOLOv8', 'DeepSORT', 'FastAPI', 'React', 'MongoDB', 'WebSockets', 'Docker']
+    },
+    {
+      id: 'delhi-doors',
+      name: 'Delhi Doors',
+      sub: 'A growth agency site with an interactive 3D glass hero and a real lead pipeline behind it.',
+      tags: ['three.js', 'express', 'sqlite'],
+      year: '2026',
+      image: 'assets/projects/delhi-doors.jpg',
+      repo: 'https://github.com/Musa2609/Delhi-Door',
+      why: 'I wanted the agency site to do more than look good. The 3D hero should lead somewhere measurable.',
+      problem: 'Small agency sites are usually static brochures. They do not capture, qualify, or route leads, so the visual is the whole product.',
+      solution: 'Delhi Doors pairs an interactive 3D glass hero with an Express and SQLite lead pipeline and Resend notifications. The visual is the hook; the backend is the follow-through. Every enquiry lands in a place someone can act on.',
+      stack: ['React', 'Three.js', 'Express', 'SQLite', 'Resend']
+    },
+    {
+      id: 'beware',
+      name: 'Beware',
+      sub: 'One exposure score from breach, malware and IP signals — and the evidence behind it.',
+      tags: ['react', 'security', 'data'],
+      year: '2026',
+      image: 'assets/projects/beware.jpg',
+      repo: 'https://github.com/Musa2609/beware2',
+      why: 'Privacy risk is scattered across breach notices, malware feeds, and IP data. I wanted a single screen that connects the dots.',
+      problem: 'People are told they are exposed, but not what that exposure means or which signal matters most. A list of alerts is not the same as a risk score.',
+      solution: 'Beware aggregates breach, malware, and IP signals into one risk score, then breaks the score down so the user can see which evidence moved it. The dashboard is built for the question underneath the alert: what should I do next?',
+      stack: ['React', 'Breach data', 'Malware feeds', 'IP intelligence', 'Risk scoring']
+    }
+  ];
+
+  function pad(n) { return String(n).padStart(2, '0'); }
+
+  var imagesPreloaded = false;
+  function preloadProjectImages() {
+    if (imagesPreloaded) return;
+    imagesPreloaded = true;
+    for (var i = 0; i < PROJECTS.length; i++) {
+      var im = new Image();
+      im.decoding = 'async';
+      im.src = PROJECTS[i].image;
+    }
+  }
+
+  function renderProjectList() {
+    if (!projList) return;
+    projList.innerHTML = PROJECTS.map(function (p, i) {
+      return '<button class="prow" type="button" data-proj="' + p.id + '">' +
+        '<span class="prow__icon"><img src="' + p.image + '" alt="" loading="lazy" decoding="async" /></span>' +
+        '<span class="prow__idx">' + pad(i + 1) + '</span>' +
+        '<span class="prow__main"><span class="prow__name">' + p.name + '</span><span class="prow__sub">' + p.sub + '</span></span>' +
+        '<span class="prow__tags">' + p.tags.slice(0, 2).join(' · ') + '</span>' +
+        '<span class="prow__ar" aria-hidden="true">↗</span>' +
+      '</button>';
+    }).join('');
+    if (projCount) projCount.textContent = pad(PROJECTS.length) + ' entries';
+  }
+  renderProjectList();
+
+  function detailHTML(p, idx) {
+    var next = (idx + 1) % PROJECTS.length;
+    var prev = (idx - 1 + PROJECTS.length) % PROJECTS.length;
+    return '<div class="pdet">' +
+      '<div class="pdet__media"><img src="' + p.image + '" alt="' + p.name + ' project preview" decoding="async" /><span class="pdet__year">' + p.year + '</span></div>' +
+      '<div class="pdet__content">' +
+        '<p class="pdet__kick">project / ' + pad(idx + 1) + '</p>' +
+        '<h2 class="pdet__title">' + p.name + '</h2>' +
+        '<p class="pdet__sub">' + p.sub + '</p>' +
+        '<div class="pdet__links"><a href="' + p.repo + '" target="_blank" rel="noopener">github ↗</a></div>' +
+        '<div class="pdet__sec"><h3>why i built it</h3><p>' + p.why + '</p></div>' +
+        '<div class="pdet__sec"><h3>the problem</h3><p>' + p.problem + '</p></div>' +
+        '<div class="pdet__sec"><h3>how i solved it</h3><p>' + p.solution + '</p></div>' +
+        '<div class="pdet__sec"><h3>stack</h3><ul class="pdet__tags">' + p.stack.map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ul></div>' +
+        '<div class="pdet__foot">' +
+          '<button type="button" data-prev="' + p.id + '">← ' + PROJECTS[prev].name + '</button>' +
+          '<button type="button" data-next="' + p.id + '">' + PROJECTS[next].name + ' →</button>' +
+        '</div>' +
+      '</div>' +
+    '</div>';
+  }
+
+  /* ------------------------- musa.run ------------------------- */
+  var gameCtx = gameCanvas && gameCanvas.getContext ? gameCanvas.getContext('2d') : null;
+  var gameRunning = false, gameRunId = 0, gameLast = 0, gamePoints = 0, gameBestValue = 0;
+  var gameSpawn = 82, gameObstacles = [];
+  var gamePlayer = { x: 74, y: 254, w: 32, h: 46, vy: 0, grounded: true };
+  var GAME_GROUND = 300;
+
+  try { gameBestValue = parseInt(localStorage.getItem('musa-run-best') || '0', 10) || 0; } catch (e) {}
+
+  function gamePad(n) { return String(Math.max(0, Math.floor(n))).padStart(4, '0'); }
+  function updateGameHud() {
+    if (gameScore) gameScore.textContent = gamePad(gamePoints);
+    if (gameBest) gameBest.textContent = gamePad(gameBestValue);
+  }
+
+  function drawGame(message) {
+    if (!gameCtx || !gameCanvas) return;
+    var ctx = gameCtx, w = gameCanvas.width, h = gameCanvas.height;
+    ctx.clearRect(0, 0, w, h);
+    ctx.fillStyle = '#030303';
+    ctx.fillRect(0, 0, w, h);
+
+    ctx.strokeStyle = 'rgba(255,255,255,.055)';
+    ctx.lineWidth = 1;
+    for (var gx = 0; gx <= w; gx += 40) { ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, GAME_GROUND); ctx.stroke(); }
+    for (var gy = 20; gy < GAME_GROUND; gy += 40) { ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(w, gy); ctx.stroke(); }
+
+    ctx.fillStyle = 'rgba(255,255,255,.38)';
+    for (var s = 0; s < 18; s++) {
+      var sx = (s * 83 + 37) % w, sy = (s * 47 + 19) % 185;
+      ctx.fillRect(sx, sy, s % 3 === 0 ? 2 : 1, s % 3 === 0 ? 2 : 1);
+    }
+
+    ctx.strokeStyle = 'rgba(255,255,255,.72)';
+    ctx.beginPath(); ctx.moveTo(0, GAME_GROUND + .5); ctx.lineTo(w, GAME_GROUND + .5); ctx.stroke();
+    ctx.fillStyle = 'rgba(255,255,255,.05)';
+    ctx.fillRect(0, GAME_GROUND + 1, w, h - GAME_GROUND);
+
+    for (var i = 0; i < gameObstacles.length; i++) {
+      var o = gameObstacles[i];
+      ctx.fillStyle = '#0a0a0a';
+      ctx.strokeStyle = 'rgba(255,255,255,.88)';
+      ctx.lineWidth = 2;
+      ctx.fillRect(o.x, GAME_GROUND - o.h, o.w, o.h);
+      ctx.strokeRect(o.x + 1, GAME_GROUND - o.h + 1, o.w - 2, o.h - 2);
+      ctx.beginPath();
+      ctx.moveTo(o.x + 5, GAME_GROUND - o.h + 8);
+      ctx.lineTo(o.x + o.w - 5, GAME_GROUND - 7);
+      ctx.stroke();
+    }
+
+    var p = gamePlayer;
+    ctx.fillStyle = '#f4f4f4';
+    ctx.fillRect(p.x, p.y, p.w, p.h);
+    ctx.fillStyle = '#050505';
+    ctx.fillRect(p.x + 20, p.y + 9, 5, 5);
+    ctx.fillRect(p.x + 6, p.y + p.h - 7, 7, 7);
+    ctx.fillRect(p.x + 22, p.y + p.h - 7, 7, 7);
+    ctx.strokeStyle = 'rgba(255,255,255,.55)';
+    ctx.beginPath(); ctx.moveTo(p.x - 12, p.y + p.h - 8); ctx.lineTo(p.x - 3, p.y + p.h - 8); ctx.stroke();
+
+    ctx.fillStyle = 'rgba(255,255,255,.5)';
+    ctx.font = '12px monospace';
+    ctx.textAlign = 'left';
+    ctx.fillText('MUSA.RUN // BUILD 01', 18, 335);
+
+    if (message) {
+      ctx.fillStyle = 'rgba(0,0,0,.72)';
+      ctx.fillRect(0, 0, w, h);
+      ctx.fillStyle = '#fff';
+      ctx.font = '26px monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText(message.toUpperCase(), w / 2, 164);
+      ctx.fillStyle = 'rgba(255,255,255,.58)';
+      ctx.font = '13px monospace';
+      ctx.fillText('SPACE / ↑ / TAP TO JUMP', w / 2, 194);
+    }
+  }
+
+  function resetGame() {
+    gamePoints = 0;
+    gameSpawn = 82;
+    gameObstacles = [];
+    gamePlayer.y = GAME_GROUND - gamePlayer.h;
+    gamePlayer.vy = 0;
+    gamePlayer.grounded = true;
+    updateGameHud();
+  }
+
+  function endGame() {
+    gameRunning = false;
+    if (gamePoints > gameBestValue) {
+      gameBestValue = Math.floor(gamePoints);
+      try { localStorage.setItem('musa-run-best', String(gameBestValue)); } catch (e) {}
+    }
+    updateGameHud();
+    if (gameStatus) gameStatus.textContent = 'game over · score ' + gamePad(gamePoints);
+    drawGame('game over');
+  }
+
+  function updateGame(step) {
+    var speed = 6 + Math.min(5.2, gamePoints / 170);
+    gamePlayer.vy += .72 * step;
+    gamePlayer.y += gamePlayer.vy * step;
+    if (gamePlayer.y >= GAME_GROUND - gamePlayer.h) {
+      gamePlayer.y = GAME_GROUND - gamePlayer.h;
+      gamePlayer.vy = 0;
+      gamePlayer.grounded = true;
+    }
+
+    gameSpawn -= step;
+    if (gameSpawn <= 0) {
+      var oh = 31 + Math.random() * 37;
+      gameObstacles.push({ x: gameCanvas.width + 12, w: 25 + Math.random() * 17, h: oh });
+      gameSpawn = Math.max(54, 94 - speed * 2) + Math.random() * 42;
+    }
+
+    for (var i = gameObstacles.length - 1; i >= 0; i--) {
+      var o = gameObstacles[i];
+      o.x -= speed * step;
+      if (o.x + o.w < 0) gameObstacles.splice(i, 1);
+      else if (gamePlayer.x + 5 < o.x + o.w && gamePlayer.x + gamePlayer.w - 5 > o.x &&
+               gamePlayer.y + 5 < GAME_GROUND && gamePlayer.y + gamePlayer.h - 3 > GAME_GROUND - o.h) {
+        endGame();
+        return;
+      }
+    }
+    gamePoints += .5 * step;
+    updateGameHud();
+  }
+
+  function gameLoop(now, id) {
+    if (!gameRunning || id !== gameRunId) return;
+    if (openWin !== winGame || document.hidden) { pauseGame(); return; }
+    if (!gameLast) gameLast = now;
+    var step = Math.min(2.35, (now - gameLast) / 16.667) || 1;
+    gameLast = now;
+    updateGame(step);
+    if (!gameRunning) return;
+    drawGame('');
+    requestAnimationFrame(function (next) { gameLoop(next, id); });
+  }
+
+  function startGame() {
+    if (!gameCtx) return;
+    gameRunId++;
+    gameRunning = true;
+    gameLast = 0;
+    resetGame();
+    if (gameStatus) gameStatus.textContent = 'running';
+    var id = gameRunId;
+    requestAnimationFrame(function (now) { gameLoop(now, id); });
+  }
+
+  function pauseGame() {
+    if (!gameRunning) return;
+    gameRunning = false;
+    gameRunId++;
+    if (gameStatus) gameStatus.textContent = 'paused';
+  }
+
+  function jumpGame() {
+    if (!gameRunning) { startGame(); return; }
+    if (!gamePlayer.grounded) return;
+    gamePlayer.grounded = false;
+    gamePlayer.vy = -13.2;
+  }
+
+  function launchGame() {
+    startGame();
+    setPath('~/games/musa-run.exe', 'space / ↑ / tap to jump');
+    requestAnimationFrame(function () {
+      if (gameCanvas) { try { gameCanvas.focus({ preventScroll: true }); } catch (e) {} }
+    });
+  }
+
+  if (gameStart) gameStart.addEventListener('click', function () { startGame(); if (gameCanvas) gameCanvas.focus(); });
+  if (gameCanvas) gameCanvas.addEventListener('pointerdown', function (e) { e.preventDefault(); gameCanvas.focus(); jumpGame(); });
+  document.addEventListener('keydown', function (e) {
+    if (!active || openWin !== winGame) return;
+    if (e.code === 'Space' || e.key === 'ArrowUp' || e.key.toLowerCase() === 'w') {
+      e.preventDefault();
+      jumpGame();
+    }
+  });
+  updateGameHud();
+  resetGame();
+  drawGame('press start');
+
+  /* ------------------------- window manager ------------------------- */
+  var openWin = null;
+  var lastFocus = null;
+  var bootPlayed = false;
+
+  function pathFor(id) {
+    if (id === 'winProjects') return '~/projects';
+    if (id === 'winResume') return '~/resume.pdf';
+    if (id === 'winExperience') return '~/experience';
+    if (id === 'winAbout') return '~/about.txt';
+    if (id === 'winGame') return '~/games/musa-run.exe';
+    return '~/desktop';
+  }
+
+  var touchMode = !!(window.matchMedia && window.matchMedia('(hover: none)').matches);
+  function closeHint() { return touchMode ? 'tap × to close' : 'esc to close'; }
+
+  function setPath(path, msg) {
+    if (osPath) osPath.textContent = path;
+    if (osMsg && msg) osMsg.textContent = msg;
+  }
+
+  function resetProjectView() {
+    if (!projListWrap || !projDetailWrap) return;
+    projListWrap.hidden = false;
+    projDetailWrap.hidden = true;
+    projDetailWrap.innerHTML = '';
+    if (projBack) projBack.hidden = true;
+    if (winTitles.winProjects) winTitles.winProjects.textContent = 'projects/';
+    if (projCount) {
+      projCount.hidden = false;
+      projCount.textContent = pad(PROJECTS.length) + ' entries';
+    }
+  }
+
+  function isCompactScreen() {
+    if (!(screenEl.clientWidth > 0)) return false;
+    if (!window.matchMedia) return screenEl.clientWidth < 800;
+    return window.matchMedia('(max-width: 820px), (orientation: portrait) and (max-width: 1100px)').matches;
+  }
+
+  function makeModalIfNeeded() {
+    if (isCompactScreen()) {
+      screenEl.classList.add('is-modal');
+      document.body.classList.add('is-os-modal');
+      if (document.body.classList.contains('is-menu')) {
+        document.body.classList.remove('is-menu');
+        var menuToggle = document.getElementById('navToggle');
+        if (menuToggle) menuToggle.setAttribute('aria-expanded', 'false');
+      }
+      return true;
+    }
+    return false;
+  }
+
+  function openWindow(id) {
+    var win = document.getElementById(id);
+    if (!win) return;
+    if (id !== 'winGame') pauseGame();
+    var focused = document.activeElement;
+    if (focused && focused.classList && focused.classList.contains('osicon')) lastFocus = focused;
+    if (!lastFocus) lastFocus = document.querySelector('.osicon');
+
+    [].forEach.call(document.querySelectorAll('.oswin'), function (w) {
+      w.hidden = w !== win;
+      w.removeAttribute('aria-modal');
+    });
+    win.hidden = false;
+    openWin = win;
+    os.classList.add('is-open');
+    if (osShade) osShade.hidden = false;
+    var modal = makeModalIfNeeded();
+    if (modal) win.setAttribute('aria-modal', 'true');
+    setPath(pathFor(id), 'window open · ' + closeHint());
+    requestAnimationFrame(function () {
+      var focusEl = win.querySelector('[data-close]') || win.querySelector('button, a');
+      if (focusEl) { try { focusEl.focus({ preventScroll: true }); } catch (e) {} }
+    });
+  }
+
+  function closeWindow() {
+    pauseGame();
+    [].forEach.call(document.querySelectorAll('.oswin'), function (w) {
+      w.hidden = true;
+      w.removeAttribute('aria-modal');
+    });
+    os.classList.remove('is-open');
+    if (osShade) osShade.hidden = true;
+    screenEl.classList.remove('is-modal');
+    document.body.classList.remove('is-os-modal');
+    openWin = null;
+    resetProjectView();
+    setPath('~/desktop', 'select an icon to open');
+    if (lastFocus && lastFocus.focus) {
+      try { lastFocus.focus({ preventScroll: true }); } catch (e) {}
+    }
+    if (active) requestAnimationFrame(positionScreen);
+  }
+
+  function showProjectList() {
+    resetProjectView();
+    setPath('~/projects', pad(PROJECTS.length) + ' projects indexed');
+  }
+
+  function openProject(id) {
+    var idx = -1;
+    for (var i = 0; i < PROJECTS.length; i++) if (PROJECTS[i].id === id) idx = i;
+    if (idx < 0) return;
+    if (openWin !== winProjects) {
+      openWindow('winProjects');
+    } else {
+      makeModalIfNeeded();
+      setPath('~/projects/' + id, 'project open · ' + closeHint());
+    }
+    if (projListWrap) projListWrap.hidden = true;
+    if (projDetailWrap) {
+      projDetailWrap.hidden = false;
+      projDetailWrap.innerHTML = detailHTML(PROJECTS[idx], idx);
+      projDetailWrap.scrollTop = 0;
+    }
+    if (projBack) projBack.hidden = false;
+    if (winTitles.winProjects) winTitles.winProjects.textContent = PROJECTS[idx].name;
+    if (projCount) { projCount.hidden = false; projCount.textContent = 'project / ' + pad(idx + 1); }
+    requestAnimationFrame(function () {
+      if (projBack) { try { projBack.focus({ preventScroll: true }); } catch (e) {} }
+    });
+  }
+
+  function openApp(app) {
+    if (app === 'projects') {
+      openWindow('winProjects');
+      showProjectList();
+    } else if (app === 'resume') {
+      openWindow('winResume');
+    } else if (app === 'experience') {
+      openWindow('winExperience');
+    } else if (app === 'about') {
+      openWindow('winAbout');
+    } else if (app === 'game') {
+      openWindow('winGame');
+      launchGame();
+    }
+  }
+
+  os.addEventListener('click', function (e) {
+    var appBtn = e.target.closest('[data-app]');
+    if (appBtn) {
+      e.preventDefault();
+      if (appBtn.classList.contains('osicon')) lastFocus = appBtn;
+      openApp(appBtn.getAttribute('data-app'));
+      return;
+    }
+    var closeBtn = e.target.closest('[data-close]');
+    if (closeBtn) { e.preventDefault(); closeWindow(); return; }
+    var projBtn = e.target.closest('[data-proj]');
+    if (projBtn) { e.preventDefault(); openProject(projBtn.getAttribute('data-proj')); return; }
+    var nextBtn = e.target.closest('[data-next]');
+    if (nextBtn) {
+      e.preventDefault();
+      var cur = nextBtn.getAttribute('data-next');
+      for (var i = 0; i < PROJECTS.length; i++) if (PROJECTS[i].id === cur) openProject(PROJECTS[(i + 1) % PROJECTS.length].id);
+      return;
+    }
+    var prevBtn = e.target.closest('[data-prev]');
+    if (prevBtn) {
+      e.preventDefault();
+      var cur2 = prevBtn.getAttribute('data-prev');
+      for (var j = 0; j < PROJECTS.length; j++) if (PROJECTS[j].id === cur2) openProject(PROJECTS[(j - 1 + PROJECTS.length) % PROJECTS.length].id);
+    }
+  });
+
+  if (projBack) projBack.addEventListener('click', function (e) { e.preventDefault(); showProjectList(); });
+  if (osShade) osShade.addEventListener('click', closeWindow);
+
+  document.addEventListener('keydown', function (e) {
+    if (!active || !openWin) return;
+    if (e.key === 'Tab' && screenEl.classList.contains('is-modal')) {
+      var f = [].filter.call(openWin.querySelectorAll('a[href],button:not([disabled]),input,select,textarea,[tabindex]:not([tabindex="-1"])'), function (el) {
+        return el.getClientRects().length > 0;
+      });
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && (document.activeElement === first || !openWin.contains(document.activeElement))) {
+        e.preventDefault(); last.focus();
+      } else if (!e.shiftKey && (document.activeElement === last || !openWin.contains(document.activeElement))) {
+        e.preventDefault(); first.focus();
+      }
+      return;
+    }
+    if (e.key !== 'Escape') return;
+    if (projDetailWrap && !projDetailWrap.hidden) {
+      e.preventDefault();
+      showProjectList();
+      return;
+    }
+    e.preventDefault();
+    closeWindow();
+  });
+
+  function tickClock() {
+    if (!osClock) return;
+    var d = new Date();
+    osClock.textContent = pad(d.getHours()) + ':' + pad(d.getMinutes());
+  }
+  tickClock();
+  setInterval(tickClock, 30000);
+
+  /* ------------------------- 3D workstation ------------------------- */
+  var THREE = window.THREE;
+  var renderer = null, scene3 = null, camera = null, root = null, screenQuad = null, spill = null, ground3 = null;
+  var spillSideA = null, spillSideB = null, rimHot3 = null, bloomFx3 = null;
+  var started = false, modelReady = false, active = false, inView = true, revealed = false, failed = false;
+  var modelSize = { x: 2.50, y: 2.00, z: 1.12 };
+  var lastRect = null;
+
+  /* ------------------------- 3D presentation -------------------------
+     The monitor render and the live OS screen sit on one plane, so the
+     whole workstation can tilt like the design TV without breaking the
+     pin between the display and the DOM desktop underneath it. */
+  var BASE_YAW = -0.14, BASE_PITCH = 0.038;
+  var tiltYaw = BASE_YAW, tiltPitch = BASE_PITCH;
+  var tiltVYaw = 0, tiltVPitch = 0;
+  var tiltDrag = false, tiltLastX = 0, tiltLastY = 0, tiltLast = 0, tiltPointerId = null;
+  var screenHold = false;
+  var TILT_YAW = 0.31, TILT_PITCH = 0.15;
+
+  function tiltTick(now) {
+    requestAnimationFrame(tiltTick);
+    if (!sceneEl || !active || !inView || document.hidden) return;
+    if (screenEl.classList.contains('is-modal')) return;
+
+    if (!tiltLast) tiltLast = now;
+    var dt = Math.min(0.05, (now - tiltLast) / 1000) || 0.016;
+    tiltLast = now;
+
+    if (!tiltDrag) {
+      tiltYaw += tiltVYaw;
+      tiltPitch += tiltVPitch;
+      tiltVYaw *= 0.94;
+      tiltVPitch *= 0.94;
+      tiltPitch = Math.max(-TILT_PITCH, Math.min(TILT_PITCH, tiltPitch));
+
+      if (!reduce) {
+        var t = now / 1000;
+        var still = openWin || screenHold || touchMode;
+        var idleY = BASE_YAW;
+        var idleX = BASE_PITCH;
+        if (!still) {
+          idleY = BASE_YAW + Math.sin(t * 0.27) * 0.042;
+          idleX = BASE_PITCH + Math.sin(t * 0.19 + 0.7) * 0.014;
+          tiltYaw += (idleY - tiltYaw) * Math.min(1, dt * .55);
+          tiltPitch += (idleX - tiltPitch) * Math.min(1, dt * .55);
+        } else if (touchMode && !openWin && !screenHold) {
+          tiltYaw += (BASE_YAW - tiltYaw) * Math.min(1, dt * 3);
+          tiltPitch += (BASE_PITCH - tiltPitch) * Math.min(1, dt * 3);
+        }
+      } else {
+        tiltYaw += (BASE_YAW - tiltYaw) * Math.min(1, dt * 3);
+        tiltPitch += (BASE_PITCH - tiltPitch) * Math.min(1, dt * 3);
+      }
+    }
+
+    var floatY = (reduce || openWin || screenHold || touchMode) ? 0 : Math.sin(now / 1000 * 0.6) * .008;
+    if (root && modelReady) {
+      /* Rotate the actual GLB, not a flat canvas. The live DOM screen is then
+         projected onto the four corners of the model's display below. */
+      root.rotation.order = 'YXZ';
+      root.rotation.y = tiltYaw;
+      root.rotation.x = tiltPitch;
+      root.position.y = floatY;
+      root.updateMatrixWorld(true);
+      sceneEl.style.transform = 'none';
+      positionScreen();
+    } else {
+      sceneEl.style.transform =
+        'perspective(1500px) rotateX(' + (tiltPitch * 180 / Math.PI).toFixed(2) + 'deg)' +
+        ' rotateY(' + (tiltYaw * 180 / Math.PI).toFixed(2) + 'deg)';
+    }
+  }
+  requestAnimationFrame(tiltTick);
+
+  canvas.addEventListener('pointerdown', function (e) {
+    if (!active || screenEl.classList.contains('is-modal')) return;
+    if (e.button !== undefined && e.button !== 0) return;
+    tiltDrag = true;
+    tiltPointerId = e.pointerId;
+    tiltLastX = e.clientX;
+    tiltLastY = e.clientY;
+    canvas.style.cursor = 'grabbing';
+    if (canvas.setPointerCapture) {
+      try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
+    }
+  });
+
+  canvas.addEventListener('pointermove', function (e) {
+    if (!tiltDrag) return;
+    var dx = e.clientX - tiltLastX, dy = e.clientY - tiltLastY;
+    tiltLastX = e.clientX;
+    tiltLastY = e.clientY;
+    tiltYaw += dx * 0.0026;
+    tiltPitch += dy * 0.0018;
+    tiltYaw = Math.max(-TILT_YAW, Math.min(TILT_YAW, tiltYaw));
+    tiltPitch = Math.max(-TILT_PITCH, Math.min(TILT_PITCH, tiltPitch));
+    tiltVYaw = dx * 0.0007;
+    tiltVPitch = dy * 0.00045;
+  });
+
+  function endTilt() {
+    if (!tiltDrag) return;
+    tiltDrag = false;
+    canvas.style.cursor = 'grab';
+    if (canvas.releasePointerCapture && tiltPointerId !== null) {
+      try { canvas.releasePointerCapture(tiltPointerId); } catch (err) {}
+    }
+    tiltPointerId = null;
+  }
+  canvas.addEventListener('pointerup', endTilt);
+  canvas.addEventListener('pointercancel', endTilt);
+  canvas.addEventListener('pointerleave', function () { if (tiltDrag) endTilt(); });
+
+  /* settle the workstation as soon as the pointer or keyboard reaches the
+     live screen, so desktop icons never move away from a click */
+  screenEl.addEventListener('pointerenter', function () { screenHold = true; });
+  screenEl.addEventListener('pointerleave', function () { screenHold = false; });
+  screenEl.addEventListener('focusin', function () { screenHold = true; });
+  screenEl.addEventListener('focusout', function (e) {
+    if (!screenEl.contains(e.relatedTarget)) screenHold = false;
+  });
+
+  tech.addEventListener('pointermove', function (e) {
+    var r = screenEl.getBoundingClientRect();
+    screenHold = e.clientX >= r.left && e.clientX <= r.right &&
+                 e.clientY >= r.top && e.clientY <= r.bottom;
+  }, { passive: true });
+  tech.addEventListener('pointerleave', function () { screenHold = false; });
+
+  function defaultRect() {
+    var w = sceneEl.clientWidth, h = sceneEl.clientHeight;
+    var sw, sh, x, y;
+    if (w < 900) {
+      sw = Math.min(w * 0.94, h * 1.5);
+      sh = sw / 1.709;
+      x = (w - sw) / 2;
+      y = Math.max(h * 0.17, 96);
+    } else {
+      sw = Math.min(w * 0.72, h * 1.36);
+      sh = sw / 1.709;
+      x = (w - sw) / 2;
+      y = (h - sh) / 2 - h * 0.018;
+    }
+    return { x: x, y: y, w: sw, h: sh };
+  }
+
+  function applyRect(rect) {
+    if (!rect || !screenEl) return;
+    lastRect = rect;
+    screenEl.style.left = rect.x + 'px';
+    screenEl.style.top = rect.y + 'px';
+    screenEl.style.width = rect.w + 'px';
+    screenEl.style.height = rect.h + 'px';
+    screenEl.style.transform = 'none';
+    screenEl.style.transformOrigin = '0 0';
+    screenEl.classList.toggle('is-compact', rect.w < 800);
+    screenEl.classList.toggle('is-tiny', rect.w < 460);
+
+    if (fallback) {
+      var bezel = Math.max(9, Math.min(22, rect.w * 0.028));
+      fallback.style.left = (rect.x - bezel) + 'px';
+      fallback.style.top = (rect.y - bezel) + 'px';
+      fallback.style.width = (rect.w + bezel * 2) + 'px';
+      fallback.style.height = (rect.h + bezel * 2) + 'px';
+      fallback.style.borderWidth = bezel + 'px';
+      fallback.style.setProperty('--bezel', bezel + 'px');
+    }
+
+    if (techHint) {
+      var hintTop = rect.y + rect.h + Math.max(48, rect.w * 0.36);
+      var showHint = rect.w < 800 && hintTop < sceneEl.clientHeight - 24;
+      techHint.hidden = !showHint;
+      if (showHint) {
+        techHint.style.top = hintTop + 'px';
+        techHint.style.bottom = 'auto';
+      } else {
+        techHint.style.top = '';
+        techHint.style.bottom = '';
+      }
+    }
+  }
+
+  function projectQuad(quad) {
+    var w = quad.geometry.parameters.width;
+    var h = quad.geometry.parameters.height;
+    var pts = [[-w / 2, -h / 2], [w / 2, -h / 2], [w / 2, h / 2], [-w / 2, h / 2]];
+    var minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    var cw = sceneEl.clientWidth, ch = sceneEl.clientHeight;
+    for (var i = 0; i < pts.length; i++) {
+      var v = new THREE.Vector3(pts[i][0], pts[i][1], 0).applyMatrix4(quad.matrixWorld).project(camera);
+      var x = (v.x * 0.5 + 0.5) * cw;
+      var y = (-v.y * 0.5 + 0.5) * ch;
+      if (x < minX) minX = x;
+      if (y < minY) minY = y;
+      if (x > maxX) maxX = x;
+      if (y > maxY) maxY = y;
+    }
+    return { x: minX, y: minY, w: maxX - minX, h: maxY - minY };
+  }
+
+  function projectQuadCorners(quad) {
+    var w = quad.geometry.parameters.width;
+    var h = quad.geometry.parameters.height;
+    var pts = [[-w / 2, h / 2], [w / 2, h / 2], [w / 2, -h / 2], [-w / 2, -h / 2]];
+    var out = [], cw = sceneEl.clientWidth, ch = sceneEl.clientHeight;
+    if (quad.updateWorldMatrix) quad.updateWorldMatrix(true, false);
+    else quad.updateMatrixWorld(true);
+    for (var i = 0; i < pts.length; i++) {
+      var v = new THREE.Vector3(pts[i][0], pts[i][1], 0).applyMatrix4(quad.matrixWorld).project(camera);
+      out.push({ x: (v.x * .5 + .5) * cw, y: (-v.y * .5 + .5) * ch });
+    }
+    return out;
+  }
+
+  function edgeLength(a, b) {
+    var x = b.x - a.x, y = b.y - a.y;
+    return Math.sqrt(x * x + y * y);
+  }
+
+  function quadMatrix(q, sourceW, sourceH) {
+    var x0 = q[0].x, y0 = q[0].y, x1 = q[1].x, y1 = q[1].y;
+    var x2 = q[2].x, y2 = q[2].y, x3 = q[3].x, y3 = q[3].y;
+    var dx1 = x1 - x2, dy1 = y1 - y2, dx2 = x3 - x2, dy2 = y3 - y2;
+    var sx = x0 - x1 + x2 - x3, sy = y0 - y1 + y2 - y3;
+    var den = dx1 * dy2 - dx2 * dy1;
+    if (Math.abs(den) < .000001) return null;
+    var g = (sx * dy2 - dx2 * sy) / den;
+    var h = (dx1 * sy - sx * dy1) / den;
+    var a = x1 - x0 + g * x1, b = x3 - x0 + h * x3;
+    var d = y1 - y0 + g * y1, e = y3 - y0 + h * y3;
+    return 'matrix3d(' + [
+      a / sourceW, d / sourceW, 0, g / sourceW,
+      b / sourceH, e / sourceH, 0, h / sourceH,
+      0, 0, 1, 0,
+      x0, y0, 0, 1
+    ].map(function (n) { return Number(n.toFixed(9)); }).join(',') + ')';
+  }
+
+  function applyProjectedQuad(quad) {
+    var q = projectQuadCorners(quad);
+    var visualW = (edgeLength(q[0], q[1]) + edgeLength(q[3], q[2])) / 2;
+    var planeW = quad.geometry.parameters.width, planeH = quad.geometry.parameters.height;
+    var sourceW = Math.max(1, visualW), sourceH = sourceW * planeH / planeW;
+    var matrix = quadMatrix(q, sourceW, sourceH);
+    if (!matrix) { applyRect(projectQuad(quad)); return; }
+
+    var xs = q.map(function (p) { return p.x; }), ys = q.map(function (p) { return p.y; });
+    var minX = Math.min.apply(Math, xs), maxX = Math.max.apply(Math, xs);
+    var minY = Math.min.apply(Math, ys), maxY = Math.max.apply(Math, ys);
+    var rect = { x: minX, y: minY, w: maxX - minX, h: maxY - minY };
+    lastRect = rect;
+    screenEl.style.left = '0px';
+    screenEl.style.top = '0px';
+    screenEl.style.width = sourceW + 'px';
+    screenEl.style.height = sourceH + 'px';
+    screenEl.style.transformOrigin = '0 0';
+    screenEl.style.transform = matrix;
+    screenEl.classList.toggle('is-compact', visualW < 800);
+    screenEl.classList.toggle('is-tiny', visualW < 460);
+
+    if (techHint) {
+      var hintTop = maxY + Math.max(48, visualW * .36);
+      var showHint = visualW < 800 && hintTop < sceneEl.clientHeight - 24;
+      techHint.hidden = !showHint;
+      if (showHint) { techHint.style.top = hintTop + 'px'; techHint.style.bottom = 'auto'; }
+      else { techHint.style.top = ''; techHint.style.bottom = ''; }
+    }
+  }
+
+  function positionScreen() {
+    if (!screenEl) return;
+    if (screenEl.classList.contains('is-modal')) return;
+    if (modelReady && screenQuad && camera && THREE) {
+      applyProjectedQuad(screenQuad);
+    } else {
+      applyRect(defaultRect());
+    }
+  }
+
+  function reveal() {
+    if (!revealed) {
+      revealed = true;
+      tech.classList.add('is-ready');
+      if (loadingEl) loadingEl.classList.add('is-off');
+    }
+  }
+
+  function fail(message) {
+    if (failed) return;
+    failed = true;
+    if (loadingEl) loadingEl.classList.add('is-off');
+    if (canvas) canvas.style.display = 'none';
+    if (message && window.console) console.warn('[pc] ' + message);
+    positionScreen();
+    reveal();
+  }
+
+  function start() {
+    if (started) return;
+    started = true;
+    if (!THREE || !THREE.GLTFLoader) { fail('three.js or GLTFLoader unavailable'); return; }
+
+    try {
+      renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+    } catch (err) {
+      fail('WebGL unavailable');
+      return;
+    }
+    renderer.setClearColor(0x000000, 0);
+    renderer.outputEncoding = THREE.sRGBEncoding;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.0;
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+    scene3 = new THREE.Scene();
+    camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
+    root = new THREE.Group();
+    scene3.add(root);
+
+    var studioEnv3 = window.MUSA_RENDER && window.MUSA_RENDER.studioEnvironment(renderer);
+    if (studioEnv3) scene3.environment = studioEnv3;
+
+    scene3.add(new THREE.HemisphereLight(0x71818e, 0x000000, 0.58));
+    var key = new THREE.DirectionalLight(0xffffff, 1.05);
+    key.position.set(-4, 5, 6);
+    key.castShadow = true;
+    key.shadow.mapSize.set(1024, 1024);
+    key.shadow.camera.left = key.shadow.camera.bottom = -3.5;
+    key.shadow.camera.right = key.shadow.camera.top = 3.5;
+    key.shadow.camera.near = .1;
+    key.shadow.camera.far = 16;
+    key.shadow.bias = -.0007;
+    scene3.add(key);
+    var rim = new THREE.DirectionalLight(0xd7e8f2, 0.82);
+    rim.position.set(5, 2.5, -4);
+    scene3.add(rim);
+    var fill = new THREE.DirectionalLight(0xffffff, 0.58);
+    fill.position.set(-6, -1, 3);
+    scene3.add(fill);
+    rimHot3 = new THREE.DirectionalLight(0xf1dbe4, 0.1);
+    rimHot3.position.set(-8, -4, -5);
+    scene3.add(rimHot3);
+    spill = new THREE.PointLight(0xdfeaff, 0.5, 5, 2);
+    spill.position.set(0, 0.28, 1.35);
+    spillSideA = new THREE.PointLight(0xd8e9f2, 0.22, 4, 2);
+    spillSideB = new THREE.PointLight(0xf0e6ea, 0.14, 4, 2);
+    scene3.add(spill, spillSideA, spillSideB);
+
+    bloomFx3 = null;
+
+    new THREE.GLTFLoader().load('assets/models/dell.glb', function (gltf) {
+      var src = gltf.scene;
+      var screenMesh = null;
+      var screenMeshes = [];
+      src.traverse(function (o) {
+        if (!o.isMesh) return;
+        o.frustumCulled = false;
+        o.castShadow = true;
+        o.receiveShadow = true;
+        if (o.material) {
+          var preservePaper = /^Plane\.00[67]$/.test(o.name || '');
+          var polish = function (m) {
+            m = m.clone();
+            m.envMapIntensity = preservePaper ? .55 : 1.18;
+            if (preservePaper) {
+              if (m.color) m.color.multiplyScalar(.58);
+              if (m.metalness !== undefined) { m.metalness = 0; m.roughness = 1; }
+            } else if (m.metalness !== undefined) {
+              m.metalness = Math.min(1, m.metalness * .94 + .07);
+              m.roughness = Math.max(.28, m.roughness * .78);
+            }
+            m.needsUpdate = true;
+            return m;
+          };
+          o.material = Array.isArray(o.material) ? o.material.map(polish) : polish(o.material);
+        }
+        var n = o.name || '';
+        var pn = o.parent && o.parent.name || '';
+        var gn = o.geometry && o.geometry.name || '';
+        var mats = Array.isArray(o.material) ? o.material : [o.material];
+        var bakedDesktop = mats.some(function (m) { return m && m.name === 'Material.008'; });
+        /* Material.008 contains the baked GNOME desktop. Collect every related
+           plane so none of the original UI can leak around the live display. */
+        if (bakedDesktop || n === 'Plane.004' || pn === 'Plane.004') {
+          screenMeshes.push(o);
+          if (bakedDesktop || !screenMesh) screenMesh = o;
+        }
+      });
+      src.updateMatrixWorld(true);
+
+      var screenBox;
+      if (screenMesh) {
+        screenBox = new THREE.Box3().setFromObject(screenMesh);
+      } else {
+        screenBox = new THREE.Box3(
+          new THREE.Vector3(0.739, 3.464, -2.123),
+          new THREE.Vector3(0.741, 5.939, 2.108)
+        );
+      }
+      var scenter = screenBox.getCenter(new THREE.Vector3());
+      var ssize = screenBox.getSize(new THREE.Vector3());
+      if (ssize.z < 0.01) ssize.z = ssize.x;
+      if (ssize.y < 0.01) ssize.y = 2.475;
+
+      for (var sm = 0; sm < screenMeshes.length; sm++) screenMeshes[sm].visible = false;
+
+      /* Full recessed black glass replaces the baked wallpaper. The smaller
+         projection quad leaves a narrow, physical-looking inner bezel around
+         the HTML desktop instead of exposing the old screen at the edges. */
+      var quadMat = new THREE.MeshBasicMaterial({ color: 0x030303, side: THREE.DoubleSide, toneMapped: false });
+      var backstop = new THREE.Mesh(new THREE.PlaneGeometry(ssize.z, ssize.y), quadMat);
+      backstop.rotation.y = Math.PI / 2;
+      backstop.position.set(scenter.x, scenter.y, scenter.z);
+      src.add(backstop);
+
+      var quadGeo = new THREE.PlaneGeometry(ssize.z * .948, ssize.y * .90);
+      screenQuad = new THREE.Mesh(quadGeo, quadMat);
+      screenQuad.rotation.y = Math.PI / 2;
+      screenQuad.position.set(scenter.x - 0.006, scenter.y + ssize.y * .022, scenter.z);
+      src.add(screenQuad);
+
+      /* face the camera: the model is authored looking down +X */
+      src.rotation.y = -Math.PI / 2;
+      src.updateMatrixWorld(true);
+
+      var box = new THREE.Box3().setFromObject(src);
+      var size = box.getSize(new THREE.Vector3());
+      var s = 2 / (size.y || 1);
+      src.scale.setScalar(s);
+      src.updateMatrixWorld(true);
+
+      box = new THREE.Box3().setFromObject(src);
+      src.position.sub(box.getCenter(new THREE.Vector3()));
+      src.updateMatrixWorld(true);
+
+      box = new THREE.Box3().setFromObject(src);
+      var size2 = box.getSize(new THREE.Vector3());
+      modelSize = { x: size2.x, y: size2.y, z: size2.z };
+
+      root.add(src);
+      src.updateMatrixWorld(true);
+      screenQuad.updateMatrixWorld(true);
+
+      ground3 = new THREE.Mesh(
+        new THREE.PlaneGeometry(7, 7),
+        new THREE.ShadowMaterial({ color: 0x000000, opacity: .46, transparent: true, depthWrite: false })
+      );
+      ground3.rotation.x = -Math.PI / 2;
+      ground3.position.y = box.min.y - .012;
+      ground3.position.z = .08;
+      ground3.receiveShadow = true;
+      scene3.add(ground3);
+
+      modelReady = true;
+      tech.classList.add('is-3d');
+      if (loadingEl) loadingEl.classList.add('is-off');
+      if (spill) spill.position.set(0, 0.28, box.max.z + 0.55);
+      if (spillSideA) spillSideA.position.set(-modelSize.x * .42, .18, box.max.z + .18);
+      if (spillSideB) spillSideB.position.set(modelSize.x * .42, -.2, box.max.z + .12);
+      resize();
+      reveal();
+    }, undefined, function (err) {
+      if (window.console) console.warn('[pc] model failed', err);
+      fail('model failed to load');
+    });
+
+    resize();
+  }
+
+  function resize() {
+    if (!renderer || !sceneEl) return;
+    var w = sceneEl.clientWidth, h = sceneEl.clientHeight;
+    if (!w || !h) return;
+    var dpr = Math.min(window.devicePixelRatio || 1, w < 900 ? 1.5 : 2);
+    renderer.setPixelRatio(dpr);
+    renderer.setSize(w, h, false);
+    if (bloomFx3) {
+      bloomFx3.composer.setPixelRatio(dpr);
+      bloomFx3.composer.setSize(w, h);
+    }
+    camera.aspect = w / h;
+    camera.fov = w < 900 ? 34 : 30;
+    camera.updateProjectionMatrix();
+
+    var fillX = w < 900 ? 0.94 : 0.93;
+    var fillY = w < 900 ? 0.9 : 0.96;
+    var vFov = THREE.MathUtils.degToRad(camera.fov);
+    var distH = (modelSize.y / 2) / Math.tan(vFov / 2);
+    var distW = (modelSize.x / 2) / (Math.tan(vFov / 2) * camera.aspect);
+    var dist = Math.max(distH / fillY, distW / fillX) + modelSize.z * 0.35;
+    var lookY = w < 900 ? 0.02 : 0.06;
+    camera.position.set(0, lookY, dist);
+    camera.lookAt(0, lookY, 0);
+    camera.updateProjectionMatrix();
+    positionScreen();
+  }
+
+  window.addEventListener('resize', function () { if (active) resize(); }, { passive: true });
+  if (window.ResizeObserver) new ResizeObserver(function () { if (active) resize(); }).observe(sceneEl);
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { inView = es[0].isIntersecting; }, { threshold: 0.01 }).observe(tech);
+  }
+
+  function setActive(on) {
+    active = !!on;
+    if (on) {
+      tech.hidden = false;
+      inView = true;
+      preloadProjectImages();
+      if (!started) start();
+      requestAnimationFrame(function () {
+        resize();
+        reveal();
+        if (!bootPlayed) {
+          bootPlayed = true;
+          if (osBoot) {
+            osBoot.classList.remove('is-done');
+            var bar = osBoot.querySelector('.os__bootbar i');
+            if (bar) { bar.style.animation = 'none'; void bar.offsetWidth; bar.style.animation = ''; }
+            setTimeout(function () { osBoot.classList.add('is-done'); }, reduce ? 300 : 1350);
+          }
+        }
+      });
+    } else {
+      if (screenEl.classList.contains('is-modal')) closeWindow();
+    }
+  }
+
+  var clock = THREE ? new THREE.Clock() : null;
+  function tick() {
+    requestAnimationFrame(tick);
+    if (!renderer || !active || !inView || document.hidden || failed) return;
+    var dt = Math.min(0.05, clock.getDelta());
+    if (spill) spill.intensity = 0.32 + Math.sin(clock.elapsedTime * 0.7) * 0.02;
+    if (spillSideA) spillSideA.intensity = .2 + Math.sin(clock.elapsedTime * .42) * .02;
+    if (spillSideB) spillSideB.intensity = .12 + Math.sin(clock.elapsedTime * .38 + 1.4) * .015;
+    if (rimHot3) rimHot3.intensity = .09 + Math.sin(clock.elapsedTime * .31) * .008;
+    if (bloomFx3) bloomFx3.composer.render();
+    else renderer.render(scene3, camera);
+  }
+  if (THREE) tick();
+
+  window.MUSA_PC = {
+    setActive: setActive,
+    resize: resize,
+    openApp: openApp,
+    close: closeWindow
+  };
+
+  /* the page may have loaded directly on #tech before this module existed */
+  if (location.hash === '#tech') setActive(true);
+})();
+</script>
+</body>
+</html>
