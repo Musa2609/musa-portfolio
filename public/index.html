@@ -213,14 +213,19 @@ body.is-menu .mnav__i i:last-child{transform:translateY(-3px) rotate(-45deg)}
   --el-inv:0;
   height: auto;
   display: block;
-  transform:perspective(1200px) translateY(var(--ty,0)) rotate(-7deg) rotateY(22deg) rotateX(7deg) rotate(var(--spin));
-  animation:spin-cw 52s linear infinite;
+  --turntable:perspective(1200px) translateY(var(--ty,0px)) rotate(-7deg) rotateY(22deg) rotateX(7deg);
+  transform:var(--turntable);
+  animation:vinyl-turn 3s linear infinite;
   /* hold position while the body boots, then commit so the spin animation
      is never janky or visible-twitchy for one frame */
   will-change:transform;
 }
 
 /* small background stickers */
+@keyframes vinyl-turn{
+  from{transform:var(--turntable) rotate(0turn)}
+  to{transform:var(--turntable) rotate(1turn)}
+}
 .el--spark-a{left:66%;top:77%;width:9%}
 .el--spark-b{left:84%;top:5%;width:6%}
 .el--spark-c{left:80%;top:9%;width:7%}
